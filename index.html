@@ -3,100 +3,368 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Planet Builder Idle</title>
-  <meta name="description" content="Tap to build planets cell by cell, train robot workers and prestige for more.">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-  <meta property="og:title" content="Planet Builder Idle">
-  <meta property="og:description" content="Tap to build planets cell by cell, train robot workers and prestige for more.">
-  <meta property="og:image" content="https://shadowsimd.github.io/images/icon-512.png">
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0B0E1A;
-      --card: #151a2b;
-      --text: #ECEAF2;
-      --muted: #A6A7B8;
-      --accent: #8B5584;
-      --accent-light: #DCA8D2;
-      --line: rgba(220, 168, 210, 0.45);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 32px 16px;
-      background:
-        radial-gradient(circle at 50% 30%, rgba(139, 85, 132, 0.18), transparent 55%),
-        var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      text-align: center;
-    }
-    main { width: 100%; max-width: 380px; }
-    .icon {
-      width: 144px;
-      height: 144px;
-      border-radius: 32px;
-      box-shadow: 0 0 48px rgba(255, 110, 80, 0.25), 0 8px 24px rgba(0, 0, 0, 0.5);
-      margin-bottom: 20px;
-    }
-    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: 0.01em; }
-    .tagline { margin: 0 0 28px; color: var(--muted); line-height: 1.45; }
-    .buttons { display: flex; flex-direction: column; gap: 12px; }
-    .button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 48px;
-      padding: 10px 20px;
-      border-radius: 999px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: background 0.15s, border-color 0.15s;
-    }
-    .button svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
-    .primary { background: var(--accent); color: #fff; }
-    .primary:hover { background: #9d6195; }
-    .outline { border: 1px solid var(--line); color: var(--accent-light); }
-    .outline:hover { background: rgba(220, 168, 210, 0.08); border-color: var(--accent-light); }
-    .contact {
-      margin-top: 32px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .contact a { color: var(--accent-light); text-decoration: none; overflow-wrap: anywhere; }
-    .contact a:hover { text-decoration: underline; }
-  </style>
+  <title>Planet Builder Idle – Idle planet building game for Android</title>
+  <meta name="description" content="Planet Builder Idle is a free idle game for Android: tap to build 70 planets cell by cell, hire robot workers, prestige for Planet Dust and take on challenges.">
+  <link rel="canonical" href="https://shadowsimd.github.io/">
+  <meta name="theme-color" content="#0B0E1A">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Planet Builder Idle">
+  <meta property="og:title" content="Planet Builder Idle – Idle planet building game">
+  <meta property="og:description" content="Tap to build 70 planets cell by cell, hire robot workers, prestige for Planet Dust and take on challenges. Free on Google Play.">
+  <meta property="og:url" content="https://shadowsimd.github.io/">
+  <meta property="og:image" content="https://shadowsimd.github.io/images/planet-builder-idle-feature-graphic.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Planet Builder Idle – the game's title over five colourful planets">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Planet Builder Idle – Idle planet building game">
+  <meta name="twitter:description" content="Tap to build 70 planets cell by cell, hire robot workers, prestige for Planet Dust and take on challenges.">
+  <meta name="twitter:image" content="https://shadowsimd.github.io/images/planet-builder-idle-feature-graphic.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://shadowsimd.github.io/#website",
+        "url": "https://shadowsimd.github.io/",
+        "name": "Planet Builder Idle",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://shadowsimd.github.io/#developer" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://shadowsimd.github.io/#developer",
+        "name": "Simon Déry",
+        "url": "https://shadowsimd.github.io/",
+        "email": "games.simondery@gmail.com",
+        "sameAs": [
+          "https://www.youtube.com/@SimonDery-Games",
+          "https://www.instagram.com/simondery.games/",
+          "https://www.tiktok.com/@simondery.games",
+          "https://play.google.com/store/apps/developer?id=Simon+D%C3%A9ry"
+        ]
+      },
+      {
+        "@type": ["VideoGame", "MobileApplication"],
+        "@id": "https://shadowsimd.github.io/#game",
+        "name": "Planet Builder Idle",
+        "url": "https://shadowsimd.github.io/",
+        "description": "A free idle game for Android. Start with a single glowing core in an empty void and tap to build planets cell by cell, ring by ring. Built cells earn money for upgrades, robot workers build for you, and finished planets keep earning: 70 planets across 7 star systems. Prestige for Planet Dust, a skill tree, the Dust draw with Astral workers, challenges and auto-buy keep the game going.",
+        "image": "https://shadowsimd.github.io/images/icon-512.png",
+        "screenshot": [
+          "https://shadowsimd.github.io/images/screenshots/planet-builder-idle-iris-planet-complete.webp",
+          "https://shadowsimd.github.io/images/screenshots/planet-builder-idle-singularis-worker-team.webp",
+          "https://shadowsimd.github.io/images/screenshots/planet-builder-idle-robot-workers.webp",
+          "https://shadowsimd.github.io/images/screenshots/planet-builder-idle-skill-tree.webp"
+        ],
+        "genre": ["Idle", "Incremental", "Clicker", "Simulation"],
+        "keywords": "planet builder, idle game, incremental game, clicker, tap game, space game, prestige, robot workers",
+        "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Idle game",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "playMode": "SinglePlayer",
+        "inLanguage": "en",
+        "contentRating": "Everyone",
+        "isAccessibleForFree": true,
+        "datePublished": "2026-11-22",
+        "installUrl": "https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle",
+        "sameAs": ["https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle"],
+        "author": { "@id": "https://shadowsimd.github.io/#developer" },
+        "publisher": { "@id": "https://shadowsimd.github.io/#developer" },
+        "trailer": { "@id": "https://shadowsimd.github.io/#trailer" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://shadowsimd.github.io/#trailer",
+        "name": "Planet Builder Idle – Tap. Build planets. Hire workers. Prestige.",
+        "description": "Gameplay trailer of Planet Builder Idle: tap to build planets cell by cell, hire workers to build for you, upgrade, prestige for Planet Dust and spin for legendary workers.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/imKuHfLdIdY/hqdefault.jpg",
+        "uploadDate": "2026-11-23T07:06:00-08:00",
+        "duration": "PT28S",
+        "embedUrl": "https://www.youtube.com/embed/imKuHfLdIdY",
+        "contentUrl": "https://www.youtube.com/watch?v=imKuHfLdIdY"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://shadowsimd.github.io/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is Planet Builder Idle?", "acceptedAnswer": { "@type": "Answer", "text": "Planet Builder Idle is a free idle (incremental) game for Android made by indie developer Simon Déry. You start with a single glowing core in an empty void and tap to build a planet cell by cell, ring by ring. Built cells earn money, money buys upgrades, robot workers build for you, and every finished planet keeps earning while you move on to the next, bigger one: 70 planets across 7 star systems." } },
+          { "@type": "Question", "name": "How many planets are there in Planet Builder Idle?", "acceptedAnswer": { "@type": "Answer", "text": "There are 70 planets in 7 star systems of 10: Origin (the elements), Geode (minerals), the Solar System (from the Sun to Pluto), Frontier (the dev team's picks), Deep Space, Olympus (the Greek gods) and Bestiary (mythical creatures). Planets grow from about 2,000 cells to 15,600 cells within each system, and every planet takes more work per cell than the one before." } },
+          { "@type": "Question", "name": "How do I unlock workers?", "acceptedAnswer": { "@type": "Answer", "text": "Finish your first planet, Ferros. That unlocks plants, a second currency grown by finished planets, and robot workers, which you draw with plants. Workers come in four rarities (common, rare, epic and legendary) with random bonuses such as more income, stronger taps, more plants, cheaper upgrades, bigger harvests or faster work. Working robots build your newest planet, gain experience, and get a new bonus every 25 levels. Spare workers can be sacrificed to level up your best ones." } },
+          { "@type": "Question", "name": "How does prestige work in Planet Builder Idle?", "acceptedAnswer": { "@type": "Answer", "text": "Prestige unlocks once you finish the third planet, Maris. Prestiging starts your run over (money, plants, planets and upgrades reset) in exchange for Planet Dust. You get more Planet Dust for every cell built, far more on later planets and star systems, and more again on mastered planets. All the Planet Dust you ever earn boosts your income for good: 3 Planet Dust doubles it and 99 multiplies it by 10. You also spend Planet Dust on a skill tree of 27 nodes in 5 branches, such as Auto-tap, critical taps, Momentum, luckier draws and higher worker levels. Your workers, skills and Planet Dust are kept." } },
+          { "@type": "Question", "name": "How do I get Astral workers?", "acceptedAnswer": { "@type": "Answer", "text": "Astral is the rarest worker rarity and only comes from the Dust draw, a wheel you unlock in the skill tree and spin with Planet Dust. Every Dust draw gives at least an epic worker. The Astral chance starts at 0.5% and grows by 10% with every Dust draw that is not Astral, so an Astral worker is guaranteed by the 57th draw at the latest; the chance then starts over. You also get 2 free Dust draws by watching optional ads, with one coming back every 12 hours. An Astral worker does 50 times the work of a common one and has 4 strong bonuses." } },
+          { "@type": "Question", "name": "Does Planet Builder Idle work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game plays offline and needs no account. Your progress is saved on your phone. While the game is closed, your planets and workers keep working: when you come back, the game replays your time away at a reduced speed and shows what you earned. Upgrades and the skill tree make that away time last longer and run faster. Only the optional ads need an internet connection." } },
+          { "@type": "Question", "name": "Is Planet Builder Idle free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Planet Builder Idle is free to download and play, with no in-app purchases. Ads are optional rewarded ads that you choose to watch: double your welcome-back gains, a ×2 income boost, free worker draws, free Dust draws or double Planet Dust on a prestige. No ad ever interrupts your game." } },
+          { "@type": "Question", "name": "Is Planet Builder Idle on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Planet Builder Idle is available on Android through Google Play, and an iOS version is planned. Join the Discord or follow the YouTube channel to hear when it comes out." } },
+          { "@type": "Question", "name": "What are challenges in Planet Builder Idle?", "acceptedAnswer": { "@type": "Answer", "text": "Challenges open once you finish planet 20. Each of the 5 challenges is a separate run with special rules and 3 tiers, and completing a tier gives a permanent reward: Manual Labour (no workers) unlocks auto-buy for upgrades and worker draws, Hands Off (taps do nothing) strengthens workers' bonuses and taps, Heavy Matter (slow building, high prices) speeds up building, Dust Only gives more Planet Dust, and Speedrun (one minute of real time) raises the worker level cap. Your main game waits and keeps earning at your away speed during a challenge." } },
+          { "@type": "Question", "name": "What does mastering a planet do?", "acceptedAnswer": { "@type": "Answer", "text": "Each planet has 4 upgrades of its own. Finish the planet and max all 4 to master it: every mastered planet multiplies your income by 1.25 and your plants by 1.1, and the bonuses stack. Upgrades bought on a planet are never lost, so going back to older planets always pays off." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <main>
-    <img class="icon" src="images/icon-512.png" alt="Planet Builder Idle icon" width="144" height="144">
-    <h1>Planet Builder Idle</h1>
-    <p class="tagline">Tap to build planets cell by cell, train robot workers and prestige for more.</p>
-
-    <div class="buttons">
-      <a class="button primary" href="https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
-        Get it on Google Play
-      </a>
-      <a class="button outline" href="https://discord.gg/56rw8g4PUt">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4.4 3.3A1 1 0 0 1 3 20.5V6a2 2 0 0 1 1-2zm4 6.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
-        Join the Discord
-      </a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/images/favicon.png" alt="" width="36" height="36">Planet Builder Idle</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/planets/">Planets</a>
+        <a href="/patch-notes/">Patch notes</a>
+        <a href="/socials/">Socials</a>
+      </nav>
     </div>
+  </header>
 
-    <p class="contact">
-      Questions or feedback?<br>
-      <a href="mailto:games.simondery@gmail.com">games.simondery@gmail.com</a>
-    </p>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <img class="hero-icon" src="/images/icon-512.png" alt="Planet Builder Idle app icon: the rainbow planet Iris" width="112" height="112">
+          <h1>Planet Builder Idle</h1>
+          <p class="lead">An idle planet building game for Android. Tap to build planets cell by cell, hire robot workers to build for you, and prestige for Planet Dust across 70 worlds in 7 star systems.</p>
+          <div class="buttons">
+            <a class="button primary" href="https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=organic">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+              Get it on Google Play
+            </a>
+            <a class="button outline" href="https://discord.gg/56rw8g4PUt">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4.4 3.3A1 1 0 0 1 3 20.5V6a2 2 0 0 1 1-2zm4 6.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+              Join the Discord
+            </a>
+            <span class="soon">iOS coming soon</span>
+          </div>
+          <ul class="facts">
+            <li>Free, no in-app purchases</li>
+            <li>Plays offline</li>
+            <li>70 planets</li>
+            <li>Optional rewarded ads only</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <img src="/images/planets/planet-builder-idle-singularis.webp" alt="Planet Builder Idle – Singularis, a black planet with a burning accretion disc, fully built" width="480" height="480" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap narrow">
+        <h2>What is Planet Builder Idle?</h2>
+        <p>Planet Builder Idle is a free idle game for Android phones and tablets. It starts with a single glowing core in an empty void. Every tap adds a cell, and ring by ring, your planet takes shape. Every built cell earns money, and every finished planet keeps earning while you move on to the next one, bigger and harder to build.</p>
+        <p>Money buys upgrades for each planet and permanent boosts. Finish your first planet to unlock plants and robot workers, who orbit the planet and build it for you. Later, prestige for Planet Dust to boost your income for good and grow a skill tree, spin the Dust draw for Astral workers, and take on challenges with their own rules. It is a relaxing, satisfying incremental game that you play at your own pace, made by solo indie developer Simon Déry.</p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>Features</h2>
+        <p class="section-intro">Everything you can do in Planet Builder Idle, from the first tap to the last of its 70 planets.</p>
+        <div class="cards">
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-ferros.webp" alt="Planet Builder Idle – Ferros, the rusty first planet" width="72" height="72" loading="lazy">
+            <div><h3>Build planets cell by cell</h3><p>Tap anywhere to build. Thousands of tiny cells fill each planet from the core outward, and every built cell earns money.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-earth.webp" alt="Planet Builder Idle – the Earth planet" width="72" height="72" loading="lazy">
+            <div><h3>70 planets in 7 star systems</h3><p>From rusty Ferros through the elements, rare minerals and our own solar system, into deep space, then among the Greek gods and mythical creatures. <a href="/planets/">See every planet</a>.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-aurum.webp" alt="Planet Builder Idle – Aurum, the gold planet" width="72" height="72" loading="lazy">
+            <div><h3>Upgrade and master</h3><p>Buy upgrades for each planet and permanent boosts. Max a planet's 4 upgrades to master it for a bonus that lasts forever.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-pulsar.webp" alt="Planet Builder Idle – Pulsar, a navy planet with a cyan beam" width="72" height="72" loading="lazy">
+            <div><h3>Hire robot workers</h3><p>Draw workers of four rarities with random bonuses. Watch them orbit the planet and build, level them up, and sacrifice spares to train your best.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-nebula.webp" alt="Planet Builder Idle – Nebula, violet dust lit pink and blue" width="72" height="72" loading="lazy">
+            <div><h3>Prestige and the skill tree</h3><p>Start over for Planet Dust: every grain boosts your income for good. Spend it on 27 skills: Auto-tap, critical taps, Momentum and more.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-phoenix.webp" alt="Planet Builder Idle – Phoenix, embers to flames and gold" width="72" height="72" loading="lazy">
+            <div><h3>The Dust draw and Astral workers</h3><p>Spin the Dust draw wheel for epic and legendary workers, with a growing chance at an Astral one, the rarest of all.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-zeus.webp" alt="Planet Builder Idle – Zeus, storm indigo with gold lightning" width="72" height="72" loading="lazy">
+            <div><h3>Challenges and auto-buy</h3><p>Five challenges with special rules and three tiers each. Their rewards include auto-buy for upgrades and worker draws.</p></div>
+          </article>
+          <article class="card feature">
+            <img src="/images/planets/planet-builder-idle-umbra.webp" alt="Planet Builder Idle – Umbra, a shadow planet in deep purple" width="72" height="72" loading="lazy">
+            <div><h3>Keeps growing while away</h3><p>Your planets keep working while the game is closed. Come back to collect what they built, with no account and no internet needed.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <p class="section-intro">Swipe through the game on a phone.</p>
+        <div class="shots">
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-iris-planet-complete.webp" alt="Planet Builder Idle – the rainbow planet Iris fully built, with its income per second" width="720" height="1280" loading="lazy">
+            <figcaption>Iris, the rainbow planet, complete</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-singularis-worker-team.webp" alt="Planet Builder Idle – robot workers orbiting the black planet Singularis while they build it" width="720" height="1280" loading="lazy">
+            <figcaption>Workers orbiting Singularis</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-robot-workers.webp" alt="Planet Builder Idle – the Workers tab with rare and common robot workers, their levels and bonuses" width="720" height="1280" loading="lazy">
+            <figcaption>Robot workers and their bonuses</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-upgrades.webp" alt="Planet Builder Idle – permanent upgrades: Global income, Tap strength, Away speed and Away time" width="720" height="1280" loading="lazy">
+            <figcaption>Permanent upgrades</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-prestige-planet-dust.webp" alt="Planet Builder Idle – prestige animation turning a green planet into Planet Dust" width="720" height="1280" loading="lazy">
+            <figcaption>Prestige for Planet Dust</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-skill-tree.webp" alt="Planet Builder Idle – the skill tree map, bought with Planet Dust" width="720" height="1280" loading="lazy">
+            <figcaption>The skill tree</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/screenshots/planet-builder-idle-dust-draw-wheel.webp" alt="Planet Builder Idle – the Dust draw wheel with the chance of an Astral worker" width="720" height="1280" loading="lazy">
+            <figcaption>The Dust draw wheel</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="wrap">
+        <h2>Videos</h2>
+        <p class="section-intro">The trailer and the latest Shorts from the <a href="https://www.youtube.com/@SimonDery-Games">YouTube channel</a>.</p>
+        <div class="videos">
+          <figure class="video wide">
+            <button class="player" type="button" data-id="imKuHfLdIdY" aria-label="Play the Planet Builder Idle trailer">
+              <img src="https://i.ytimg.com/vi/imKuHfLdIdY/hqdefault.jpg" alt="Planet Builder Idle trailer" width="480" height="360" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <figcaption>Trailer: tap, build planets, hire workers, prestige</figcaption>
+          </figure>
+          <figure class="video">
+            <button class="player" type="button" data-id="aLfZJFupIkU" aria-label="Play the Short: Noob vs Pro">
+              <img src="https://i.ytimg.com/vi/aLfZJFupIkU/hqdefault.jpg" alt="Noob vs Pro in Planet Builder Idle" width="480" height="360" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <figcaption>Noob vs Pro</figcaption>
+          </figure>
+          <figure class="video">
+            <button class="player" type="button" data-id="q3cwpehiBxo" aria-label="Play the Short: This game is so satisfying">
+              <img src="https://i.ytimg.com/vi/q3cwpehiBxo/hqdefault.jpg" alt="A planet being built cell by cell in Planet Builder Idle" width="480" height="360" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <figcaption>This game is so satisfying</figcaption>
+          </figure>
+          <figure class="video">
+            <button class="player" type="button" data-id="532kEGYaUQ0" aria-label="Play the Short: Ranking the top 5 planets">
+              <img src="https://i.ytimg.com/vi/532kEGYaUQ0/hqdefault.jpg" alt="Ranking the top 5 planets of Planet Builder Idle" width="480" height="360" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <figcaption>Ranking the top 5 planets</figcaption>
+          </figure>
+          <figure class="video">
+            <button class="player" type="button" data-id="9WPus4kJM1U" aria-label="Play the Short: I added challenges to my game">
+              <img src="https://i.ytimg.com/vi/9WPus4kJM1U/hqdefault.jpg" alt="Challenges in Planet Builder Idle" width="480" height="360" loading="lazy">
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <figcaption>I added challenges to my game</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap narrow faq">
+        <h2>Frequently asked questions</h2>
+
+        <h3>What is Planet Builder Idle?</h3>
+        <p>Planet Builder Idle is a free idle (incremental) game for Android made by indie developer Simon Déry. You start with a single glowing core in an empty void and tap to build a planet cell by cell, ring by ring. Built cells earn money, money buys upgrades, robot workers build for you, and every finished planet keeps earning while you move on to the next, bigger one: 70 planets across 7 star systems.</p>
+
+        <h3>How many planets are there in Planet Builder Idle?</h3>
+        <p>There are 70 planets in 7 star systems of 10: Origin (the elements), Geode (minerals), the Solar System (from the Sun to Pluto), Frontier (the dev team's picks), Deep Space, Olympus (the Greek gods) and Bestiary (mythical creatures). Planets grow from about 2,000 cells to 15,600 cells within each system, and every planet takes more work per cell than the one before. <a href="/planets/">See all 70 planets</a>.</p>
+
+        <h3>How do I unlock workers?</h3>
+        <p>Finish your first planet, Ferros. That unlocks plants, a second currency grown by finished planets, and robot workers, which you draw with plants. Workers come in four rarities (common, rare, epic and legendary) with random bonuses such as more income, stronger taps, more plants, cheaper upgrades, bigger harvests or faster work. Working robots build your newest planet, gain experience, and get a new bonus every 25 levels. Spare workers can be sacrificed to level up your best ones.</p>
+
+        <h3>How does prestige work in Planet Builder Idle?</h3>
+        <p>Prestige unlocks once you finish the third planet, Maris. Prestiging starts your run over (money, plants, planets and upgrades reset) in exchange for Planet Dust. You get more Planet Dust for every cell built, far more on later planets and star systems, and more again on mastered planets. All the Planet Dust you ever earn boosts your income for good: 3 Planet Dust doubles it and 99 multiplies it by 10. You also spend Planet Dust on a skill tree of 27 nodes in 5 branches, such as Auto-tap, critical taps, Momentum, luckier draws and higher worker levels. Your workers, skills and Planet Dust are kept.</p>
+
+        <h3>How do I get Astral workers?</h3>
+        <p>Astral is the rarest worker rarity and only comes from the Dust draw, a wheel you unlock in the skill tree and spin with Planet Dust. Every Dust draw gives at least an epic worker. The Astral chance starts at 0.5% and grows by 10% with every Dust draw that is not Astral, so an Astral worker is guaranteed by the 57th draw at the latest; the chance then starts over. You also get 2 free Dust draws by watching optional ads, with one coming back every 12 hours. An Astral worker does 50 times the work of a common one and has 4 strong bonuses.</p>
+
+        <h3>Does Planet Builder Idle work offline?</h3>
+        <p>Yes. The game plays offline and needs no account. Your progress is saved on your phone. While the game is closed, your planets and workers keep working: when you come back, the game replays your time away at a reduced speed and shows what you earned. Upgrades and the skill tree make that away time last longer and run faster. Only the optional ads need an internet connection.</p>
+
+        <h3>Is Planet Builder Idle free?</h3>
+        <p>Yes. Planet Builder Idle is free to download and play, with no in-app purchases. Ads are optional rewarded ads that you choose to watch: double your welcome-back gains, a ×2 income boost, free worker draws, free Dust draws or double Planet Dust on a prestige. No ad ever interrupts your game.</p>
+
+        <h3>Is Planet Builder Idle on iPhone?</h3>
+        <p>Not yet. Planet Builder Idle is available on Android through Google Play, and an iOS version is planned. Join the <a href="https://discord.gg/56rw8g4PUt">Discord</a> or follow the <a href="https://www.youtube.com/@SimonDery-Games">YouTube channel</a> to hear when it comes out.</p>
+
+        <h3>What are challenges in Planet Builder Idle?</h3>
+        <p>Challenges open once you finish planet 20. Each of the 5 challenges is a separate run with special rules and 3 tiers, and completing a tier gives a permanent reward: Manual Labour (no workers) unlocks auto-buy for upgrades and worker draws, Hands Off (taps do nothing) strengthens workers' bonuses and taps, Heavy Matter (slow building, high prices) speeds up building, Dust Only gives more Planet Dust, and Speedrun (one minute of real time) raises the worker level cap. Your main game waits and keeps earning at your away speed during a challenge.</p>
+
+        <h3>What does mastering a planet do?</h3>
+        <p>Each planet has 4 upgrades of its own. Finish the planet and max all 4 to master it: every mastered planet multiplies your income by 1.25 and your plants by 1.1, and the bonuses stack. Upgrades bought on a planet are never lost, so going back to older planets always pays off.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap narrow">
+        <div class="card">
+          <h2>Start building your first planet</h2>
+          <p class="muted">Free on Google Play. iOS coming soon.</p>
+          <div class="buttons">
+            <a class="button primary" href="https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=organic">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+              Get it on Google Play
+            </a>
+            <a class="button outline" href="https://discord.gg/56rw8g4PUt">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4.4 3.3A1 1 0 0 1 3 20.5V6a2 2 0 0 1 1-2zm4 6.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+              Join the Discord
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <a href="https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=organic">Google Play</a>
+        <a href="https://discord.gg/56rw8g4PUt">Discord</a>
+        <a href="https://www.youtube.com/@SimonDery-Games">YouTube</a>
+        <a href="https://www.instagram.com/simondery.games/">Instagram</a>
+        <a href="https://www.tiktok.com/@simondery.games">TikTok</a>
+        <a href="/planets/">Planets</a>
+        <a href="/patch-notes/">Patch notes</a>
+        <a href="/socials/">Socials</a>
+        <a href="https://doc-hosting.flycricket.io/planet-builder-idle-privacy-policy/f6297565-fc38-4568-b407-6d29556007ce/privacy">Privacy policy</a>
+      </nav>
+      <p>Questions or feedback? <a href="mailto:games.simondery@gmail.com">games.simondery@gmail.com</a></p>
+      <p>© 2026 Simon Déry. Planet Builder Idle is an independent game. Google Play is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+  <script src="/js/videos.js" defer></script>
 </body>
 </html>
