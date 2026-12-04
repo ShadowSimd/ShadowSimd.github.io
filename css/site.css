@@ -188,3 +188,4 @@ section { padding: 48px 0; }
 .policy th { color: var(--accent-light); font-weight: 600; }
 .policy td:first-child { color: var(--text); }
 .policy td { color: var(--muted); }
+.lang-switch { margin: -8px 0 0; font-size: 0.95rem; }
