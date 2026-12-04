@@ -169,3 +169,22 @@ section { padding: 48px 0; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--accent-light); text-decoration: underline; }
+
+/* Privacy policy */
+.policy h2 { font-size: 1.35rem; margin-top: 1.8em; scroll-margin-top: 16px; }
+.policy h3 { margin-top: 1.3em; }
+.policy ul, .policy ol { padding-left: 1.2em; }
+.policy li { margin: 4px 0; }
+.policy li::marker { color: var(--accent-light); }
+.policy .summary { margin: 24px 0; }
+.policy .summary h2 { margin-top: 0; }
+.policy .summary ul { margin: 0; }
+.policy .toc ol { columns: 2 220px; column-gap: 24px; margin: 0 0 8px; }
+.policy .toc a { text-decoration: none; }
+.policy .toc a:hover { text-decoration: underline; }
+.table-scroll { overflow-x: auto; margin: 0 0 1em; }
+.policy table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.policy th, .policy td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--card-line); }
+.policy th { color: var(--accent-light); font-weight: 600; }
+.policy td:first-child { color: var(--text); }
+.policy td { color: var(--muted); }
