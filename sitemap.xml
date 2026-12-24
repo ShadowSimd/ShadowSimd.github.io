@@ -2,9 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shadowsimd.github.io/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://shadowsimd.github.io/images/icon-512.png</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/planet-builder-idle-feature-graphic.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/screenshots/planet-builder-idle-challenges.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/screenshots/planet-builder-idle-dust-draw-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/screenshots/planet-builder-idle-iris-planet-complete.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/screenshots/planet-builder-idle-prestige-planet-dust.webp</image:loc></image:image>
@@ -15,7 +16,7 @@
   </url>
   <url>
     <loc>https://shadowsimd.github.io/planets/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-ferros.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-sylva.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-maris.webp</image:loc></image:image>
@@ -86,14 +87,44 @@
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-kraken.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-phoenix.webp</image:loc></image:image>
     <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-dragon.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-bastet.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-thoth.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-hathor.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-sobek.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-anubis.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-isis.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-horus.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-set.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-osiris.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-ra.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-neon.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-chrome.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-circuit.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-hologram.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-plasma.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-nanite.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-mainframe.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-fusion.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-quantum.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-nexus.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-red-giant.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-white-dwarf.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-dark-matter.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-dark-energy.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-entropy.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-void.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-heat-death.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-big-rip.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-big-crunch.webp</image:loc></image:image>
+    <image:image><image:loc>https://shadowsimd.github.io/images/planets/planet-builder-idle-event-horizon.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://shadowsimd.github.io/patch-notes/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://shadowsimd.github.io/socials/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://shadowsimd.github.io/privacy/</loc>
