@@ -1,0 +1,851 @@
+{
+  "language": {
+    "code": "fr",
+    "htmlLang": "fr-CA",
+    "ogLocale": "fr_CA",
+    "name": "Français",
+    "thousands": " ",
+    "months": [
+      "janvier",
+      "février",
+      "mars",
+      "avril",
+      "mai",
+      "juin",
+      "juillet",
+      "août",
+      "septembre",
+      "octobre",
+      "novembre",
+      "décembre"
+    ],
+    "date": "{day} {month} {year}",
+    "monthOnly": "{month} {year}"
+  },
+  "common": {
+    "skip": "Aller au contenu",
+    "mainNav": "Principal",
+    "footerNav": "Pied de page",
+    "home": "Accueil",
+    "planets": "Planètes",
+    "patchNotes": "Notes de mise à jour",
+    "socials": "Communauté",
+    "privacy": "Politique de confidentialité",
+    "getIt": "Télécharger sur Google Play",
+    "joinDiscord": "Rejoindre le Discord",
+    "questions": "Des questions ou des commentaires?",
+    "legal": "Simon Déry. Planet Builder Idle est un jeu indépendant. Google Play est une marque de commerce de Google LLC.",
+    "graphicAlt": "Planet Builder Idle – le titre du jeu au-dessus de cinq planètes colorées",
+    "playShort": "Lire le Short : {title}",
+    "playTrailer": "Lire la bande-annonce de Planet Builder Idle",
+    "trailerAlt": "Bande-annonce de Planet Builder Idle",
+    "shortAlt": "{title} – Short de Planet Builder Idle"
+  },
+  "home": {
+    "title": "Planet Builder Idle – Jeu idle de construction de planètes pour Android",
+    "description": "Planet Builder Idle est un jeu idle gratuit pour Android : touchez pour bâtir {planetCount} planètes, recrutez des ouvriers robots et relevez des défis.",
+    "shareTitle": "Planet Builder Idle – Jeu idle de construction de planètes",
+    "shareDescription": "Touchez pour bâtir {planetCount} planètes cellule par cellule, recrutez des ouvriers robots, faites des prestiges pour la Poussière planétaire et relevez des défis. Gratuit sur Google Play.",
+    "lead": "Un jeu idle de construction de planètes pour Android. Touchez pour bâtir des planètes cellule par cellule, recrutez des ouvriers robots qui bâtissent pour vous et faites des prestiges pour la Poussière planétaire, à travers {planetCount} mondes dans {systemCount} systèmes stellaires.",
+    "soon": "Bientôt sur iOS",
+    "iconAlt": "Icône de Planet Builder Idle : Iris, la planète arc-en-ciel",
+    "heroAlt": "Planet Builder Idle – Singularis, une planète noire au disque d'accrétion brûlant, terminée",
+    "facts": [
+      "Gratuit, sans achats intégrés",
+      "Se joue hors ligne",
+      "En français et en anglais",
+      "{planetCount} planètes",
+      "Seulement des pubs facultatives avec récompense"
+    ],
+    "aboutTitle": "Qu'est-ce que Planet Builder Idle?",
+    "about": [
+      "Planet Builder Idle est un jeu idle gratuit pour les téléphones et tablettes Android. Tout commence avec un seul noyau lumineux dans le vide. Chaque toucher ajoute une cellule et, anneau après anneau, votre planète prend forme. Chaque cellule bâtie rapporte de l'argent, et chaque planète terminée continue de rapporter pendant que vous passez à la suivante, plus grande et plus difficile à bâtir.",
+      "L'argent achète des améliorations pour chaque planète et des bonus permanents. Terminez votre première planète pour débloquer les plantes et les ouvriers robots, qui tournent autour de la planète et la bâtissent pour vous. Plus tard, faites des prestiges pour obtenir de la Poussière planétaire, qui augmente votre revenu pour de bon et fait grandir un arbre de compétences, faites tourner la roue du Tirage de poussière pour des ouvriers astraux et relevez des défis aux règles spéciales. C'est un jeu incrémental relaxant et satisfaisant, à jouer à votre rythme, créé par Simon Déry, développeur indépendant en solo."
+    ],
+    "featuresTitle": "Caractéristiques",
+    "featuresIntro": "Tout ce que vous pouvez faire dans Planet Builder Idle, du premier toucher à la dernière de ses {planetCount} planètes.",
+    "features": {
+      "build": {
+        "title": "Bâtissez des planètes cellule par cellule",
+        "text": "Touchez n'importe où pour bâtir. Des milliers de petites cellules remplissent chaque planète, du noyau vers l'extérieur, et chaque cellule bâtie rapporte de l'argent.",
+        "alt": "Planet Builder Idle – Ferros, la première planète, couleur rouille"
+      },
+      "planets": {
+        "title": "{planetCount} planètes dans {systemCount} systèmes stellaires",
+        "text": "De Ferros la rouillée aux éléments, aux minéraux rares et à notre système solaire, jusqu'aux confins de l'espace, parmi les dieux grecs, les créatures mythiques et les dieux égyptiens, puis des machines du futur jusqu'à la fin de l'univers. <a href=\"{planets}\">Voir toutes les planètes</a>.",
+        "alt": "Planet Builder Idle – la planète Terre"
+      },
+      "upgrade": {
+        "title": "Améliorez et maîtrisez",
+        "text": "Achetez des améliorations pour chaque planète et des bonus permanents. Maximisez les 4 améliorations d'une planète pour la maîtriser : chaque planète maîtrisée augmente tous vos revenus et vos plantes.",
+        "alt": "Planet Builder Idle – Aurum, la planète d'or"
+      },
+      "workers": {
+        "title": "Recrutez des ouvriers robots",
+        "text": "Tirez des ouvriers de quatre raretés avec des bonus aléatoires. Regardez-les tourner autour de la planète et bâtir, faites-les monter de niveau et sacrifiez ceux en trop pour entraîner vos meilleurs.",
+        "alt": "Planet Builder Idle – Pulsar, une planète bleu marine au faisceau cyan"
+      },
+      "prestige": {
+        "title": "Le prestige et l'arbre de compétences",
+        "text": "Recommencez pour obtenir de la Poussière planétaire : chaque grain augmente votre revenu pour de bon. Dépensez-la dans {skillCount} compétences : Toucher auto, touchers critiques et Série critique, Élan, Plans et plus encore.",
+        "alt": "Planet Builder Idle – Nebula, une poussière violette éclairée de rose et de bleu"
+      },
+      "dustDraw": {
+        "title": "Le Tirage de poussière et les ouvriers astraux",
+        "text": "Faites tourner la roue du Tirage de poussière pour des ouvriers épiques et légendaires, avec une chance grandissante d'obtenir un ouvrier astral, le plus rare de tous.",
+        "alt": "Planet Builder Idle – Phoenix, des braises aux flammes et à l'or"
+      },
+      "challenges": {
+        "title": "Défis et automatisation",
+        "text": "{challengeCount} défis aux règles spéciales, avec {tierCount} paliers chacun. Parmi leurs récompenses permanentes : l'achat auto, le sacrifice auto et le prestige auto.",
+        "alt": "Planet Builder Idle – Zeus, indigo d'orage aux éclairs dorés"
+      },
+      "away": {
+        "title": "Vos planètes grandissent en votre absence",
+        "text": "Vos planètes continuent de travailler quand le jeu est fermé. Revenez récolter ce qu'elles ont bâti, sans compte ni connexion Internet. Une sauvegarde en ligne facultative garde votre progression en sécurité.",
+        "alt": "Planet Builder Idle – Umbra, une planète d'ombre violet profond"
+      }
+    },
+    "screenshotsTitle": "Captures d'écran",
+    "screenshotsIntro": "Faites défiler le jeu tel qu'on le voit sur un téléphone.",
+    "screenshots": {
+      "iris": {
+        "caption": "Iris, la planète arc-en-ciel, terminée",
+        "alt": "Planet Builder Idle – la planète arc-en-ciel Iris terminée, avec son revenu par seconde"
+      },
+      "team": {
+        "caption": "Des ouvriers autour de Singularis",
+        "alt": "Planet Builder Idle – des ouvriers robots tournent autour de la planète noire Singularis en la bâtissant"
+      },
+      "workers": {
+        "caption": "Les ouvriers robots et leurs bonus",
+        "alt": "Planet Builder Idle – l'onglet Ouvriers avec des robots rares et communs, leurs niveaux et leurs bonus"
+      },
+      "upgrades": {
+        "caption": "Les améliorations permanentes",
+        "alt": "Planet Builder Idle – les améliorations permanentes : Revenu global, Force de toucher, Vitesse d'absence et Durée d'absence"
+      },
+      "prestige": {
+        "caption": "Un prestige pour la Poussière planétaire",
+        "alt": "Planet Builder Idle – l'animation de prestige qui change une planète verte en Poussière planétaire"
+      },
+      "skillTree": {
+        "caption": "L'arbre de compétences",
+        "alt": "Planet Builder Idle – la carte de l'arbre de compétences, acheté avec la Poussière planétaire"
+      },
+      "challenges": {
+        "caption": "Les défis et leurs récompenses",
+        "alt": "Planet Builder Idle – l'onglet Défis : Travail manuel et ses {tierCount} paliers de récompenses"
+      },
+      "dustDraw": {
+        "caption": "La roue du Tirage de poussière",
+        "alt": "Planet Builder Idle – la roue du Tirage de poussière avec la chance d'obtenir un ouvrier astral"
+      }
+    },
+    "videosTitle": "Vidéos",
+    "videosIntro": "La bande-annonce et les derniers Shorts de la <a href=\"{youtube}\">chaîne YouTube</a>, en anglais.",
+    "trailerCaption": "Bande-annonce : touchez, bâtissez des planètes, recrutez des ouvriers, faites un prestige",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "question": "Qu'est-ce que Planet Builder Idle?",
+        "answer": "Planet Builder Idle est un jeu idle (incrémental) gratuit pour Android, créé par le développeur indépendant Simon Déry. Vous commencez avec un seul noyau lumineux dans le vide et touchez l'écran pour bâtir une planète cellule par cellule, anneau par anneau. Les cellules bâties rapportent de l'argent, l'argent achète des améliorations, des ouvriers robots bâtissent pour vous, et chaque planète terminée continue de rapporter pendant que vous passez à la suivante, plus grande : {planetCount} planètes dans {systemCount} systèmes stellaires."
+      },
+      {
+        "question": "Combien y a-t-il de planètes dans Planet Builder Idle?",
+        "answer": "Il y a {planetCount} planètes dans {systemCount} systèmes stellaires de 10 : Origin (les éléments), Geode (les minéraux), le Système solaire (du Soleil à Pluton), Frontier (les choix de l'équipe), Deep Space, Olympus (les dieux grecs), Bestiary (les créatures mythiques), Heliopolis (les dieux égyptiens), Machina (la technologie du futur) et Omega (la fin de l'univers). Dans chaque système, les planètes passent d'environ 2 000 à 15 600 cellules, et chaque planète demande plus de travail par cellule que la précédente. <a href=\"{planets}\">Voir les {planetCount} planètes</a>."
+      },
+      {
+        "question": "Comment débloquer les ouvriers?",
+        "answer": "Terminez votre première planète, Ferros. Vous débloquez alors les plantes, une deuxième monnaie qui pousse sur les planètes terminées, et les ouvriers robots, que vous tirez avec des plantes. Les ouvriers ont quatre raretés (commun, rare, épique et légendaire) et des bonus aléatoires : plus de revenu, des touchers plus forts, plus de plantes, des améliorations moins chères, de plus grosses récoltes ou un travail plus rapide. Les robots au travail bâtissent votre planète la plus récente, gagnent de l'expérience et obtiennent un nouveau bonus tous les 25 niveaux. Vous pouvez sacrifier les ouvriers en trop pour faire monter vos meilleurs de niveau."
+      },
+      {
+        "question": "Comment fonctionne le prestige dans Planet Builder Idle?",
+        "answer": "Le prestige se débloque quand vous terminez la troisième planète, Maris. Faire un prestige recommence votre partie (argent, plantes, planètes et améliorations repartent de zéro) en échange de Poussière planétaire. Chaque cellule bâtie en donne, beaucoup plus sur les planètes et les systèmes suivants, et encore plus sur les planètes maîtrisées. Toute la Poussière planétaire que vous gagnez augmente votre revenu pour de bon : 3 Poussières planétaires le doublent et 99 le multiplient par 10. Vous la dépensez aussi dans un arbre de {skillCount} compétences réparties en 5 branches, comme Toucher auto, les touchers critiques et la Série critique, Élan, des tirages plus chanceux, des ouvriers de plus haut niveau et les Drones récolteurs. Vous gardez vos ouvriers, vos compétences et votre Poussière planétaire."
+      },
+      {
+        "question": "Comment obtenir des ouvriers astraux?",
+        "answer": "Astral est la rareté la plus rare et ne vient que du Tirage de poussière, une roue à débloquer dans l'arbre de compétences et à faire tourner avec de la Poussière planétaire. Chaque Tirage de poussière donne au moins un ouvrier épique. La chance d'obtenir un astral commence à 0,5 % et augmente de 10 % à chaque Tirage de poussière sans astral : un ouvrier astral est donc garanti au 57e tirage au plus tard, puis la chance repart du début. Vous avez aussi 2 Tirages de poussière gratuits en regardant des pubs facultatives, et un nouveau revient toutes les 12 heures. Des compétences font grandir la chance plus vite (Appel astral) et ramènent les tirages gratuits plus tôt (Tirages de poussière gratuits plus rapides). Un ouvrier astral fait 50 fois le travail d'un ouvrier commun et a 4 bonus puissants."
+      },
+      {
+        "question": "Planet Builder Idle fonctionne-t-il hors ligne?",
+        "answer": "Oui. Le jeu se joue hors ligne et ne demande aucun compte. Votre progression est sauvegardée sur votre téléphone et, si vous utilisez Google Play Jeux, en ligne aussi, pour la retrouver sur un autre téléphone. Quand le jeu est fermé, vos planètes et vos ouvriers continuent de travailler : à votre retour, le jeu rejoue votre temps d'absence à vitesse réduite et vous montre ce que vous avez gagné. Les améliorations et l'arbre de compétences rendent cette absence plus longue et plus rapide. Seules les pubs facultatives et la sauvegarde en ligne ont besoin d'une connexion Internet."
+      },
+      {
+        "question": "Planet Builder Idle est-il gratuit?",
+        "answer": "Oui. Planet Builder Idle est gratuit à télécharger et à jouer, sans achats intégrés. Les pubs sont facultatives, et c'est vous qui choisissez de les regarder pour une récompense : doubler vos gains à votre retour, un boost de revenu ×2, des tirages d'ouvriers gratuits, des Tirages de poussière gratuits ou deux fois plus de Poussière planétaire lors d'un prestige. Aucune pub n'interrompt jamais votre partie."
+      },
+      {
+        "question": "Planet Builder Idle est-il offert sur iPhone?",
+        "answer": "Pas encore. Planet Builder Idle est offert sur Android avec Google Play, et une version iOS est prévue. Rejoignez le <a href=\"{discord}\">Discord</a> ou suivez la <a href=\"{youtube}\">chaîne YouTube</a> pour savoir quand elle sortira."
+      },
+      {
+        "question": "En quelles langues est Planet Builder Idle?",
+        "answer": "En français et en anglais. Le jeu suit la langue de votre téléphone, et vous pouvez la choisir vous-même dans Paramètres › Langue."
+      },
+      {
+        "question": "Que sont les défis dans Planet Builder Idle?",
+        "answer": "Les défis s'ouvrent quand vous terminez la planète 20. Chacun des {challengeCount} défis est une partie à part, avec des règles spéciales et {tierCount} paliers, et réussir un palier donne une récompense permanente : Travail manuel (aucun ouvrier) débloque l'achat auto des améliorations et des ouvriers, puis le sacrifice auto et le prestige auto, Mains libres (les touchers ne font rien) renforce les bonus des ouvriers et vos touchers, Matière lourde (construction lente, prix élevés) accélère la construction, Poussière seule (ni arbre de compétences ni ouvriers) donne plus de Poussière planétaire, Speedrun (une minute de temps réel) augmente le niveau maximum des ouvriers, Critiques seulement (seuls les touchers critiques comptent) renforce les touchers critiques, et Ultra fauché (chaque amélioration achetée fait monter le prix de toutes les autres) rend les améliorations moins chères. Pendant un défi, votre partie principale attend et continue de rapporter à votre vitesse d'absence."
+      },
+      {
+        "question": "À quoi sert de maîtriser une planète?",
+        "answer": "Chaque planète a 4 améliorations bien à elle. Terminez la planète et maximisez les 4 pour la maîtriser : chaque planète maîtrisée multiplie votre revenu par 1,25 et vos plantes par 1,1, et ces bonus se cumulent. Une maîtrise dure jusqu'à votre prochain prestige, qui recommence vos planètes, et les planètes maîtrisées donnent alors plus de Poussière planétaire."
+      }
+    ],
+    "ctaTitle": "Commencez à bâtir votre première planète",
+    "ctaText": "Gratuit sur Google Play. Bientôt sur iOS.",
+    "gameDescription": "Un jeu idle gratuit pour Android. Commencez avec un seul noyau lumineux dans le vide et touchez pour bâtir des planètes cellule par cellule, anneau par anneau. Les cellules bâties rapportent de l'argent pour des améliorations, des ouvriers robots bâtissent pour vous et les planètes terminées continuent de rapporter : {planetCount} planètes dans {systemCount} systèmes stellaires. Prestige et Poussière planétaire, arbre de compétences, Tirage de poussière avec ses ouvriers astraux, {challengeCount} défis, achat auto et prestige auto prolongent la partie.",
+    "genres": [
+      "Idle",
+      "Incrémental",
+      "Clicker",
+      "Simulation"
+    ],
+    "keywords": "construction de planètes, jeu idle, jeu incrémental, clicker, jeu de l'espace, jeu hors ligne, prestige, ouvriers robots",
+    "trailerName": "Planet Builder Idle – Touchez. Bâtissez des planètes. Recrutez des ouvriers. Prestige.",
+    "trailerDescription": "Bande-annonce de Planet Builder Idle : touchez pour bâtir des planètes cellule par cellule, recrutez des ouvriers qui bâtissent pour vous, achetez des améliorations, faites des prestiges pour la Poussière planétaire et tentez d'obtenir des ouvriers légendaires."
+  },
+  "planets": {
+    "title": "Les {planetCount} planètes – Planet Builder Idle",
+    "description": "Toutes les planètes de Planet Builder Idle, de Ferros à l'Horizon des événements : {planetCount} planètes dans {systemCount} systèmes stellaires, des éléments aux dieux grecs et égyptiens, jusqu'à la fin de l'univers.",
+    "shareTitle": "Les {planetCount} planètes – Planet Builder Idle",
+    "shareDescription": "Toutes les planètes de Planet Builder Idle, de Ferros à l'Horizon des événements : {planetCount} planètes dans {systemCount} systèmes stellaires, des éléments aux dieux grecs et égyptiens, jusqu'à la fin de l'univers.",
+    "heading": "Les {planetCount} planètes de Planet Builder Idle",
+    "lead": "Toutes les planètes du jeu, terminées, dans l'ordre où vous les débloquez : {systemCount} systèmes stellaires de 10 planètes chacun. Dans un système, chaque planète est plus grande que la précédente, de {cellsMin} à {cellsMax} cellules, et chacune demande plus de travail par cellule que toutes celles d'avant.",
+    "systemsNav": "Systèmes stellaires",
+    "shareAlt": "Planet Builder Idle – Iris, la planète arc-en-ciel",
+    "pageName": "Les {planetCount} planètes de Planet Builder Idle",
+    "systemTitle": "Système stellaire {number} : {name}",
+    "systemRange": "planètes {first} à {last}",
+    "planetNumber": "PLANÈTE {number}",
+    "planetAlt": "Planet Builder Idle – {name}, planète {number}, terminée",
+    "cells": "{cells} cellules.",
+    "systems": {
+      "origin": {
+        "name": "Origin",
+        "intro": "Les éléments, de la terre et la nature au feu, à la glace, à l'ombre et à la lumière. Chaque partie commence sur Ferros, la première planète."
+      },
+      "geode": {
+        "name": "Geode",
+        "intro": "Des minéraux et des pierres précieuses, de l'améthyste à l'or."
+      },
+      "solar-system": {
+        "name": "Système solaire",
+        "intro": "Notre propre système solaire, dans l'ordre, du Soleil à Pluton."
+      },
+      "frontier": {
+        "name": "Frontier",
+        "intro": "Les choix de l'équipe : dix planètes imaginées par les gens qui font le jeu."
+      },
+      "deep-space": {
+        "name": "Deep Space",
+        "intro": "L'espace lointain : aurores, comètes, nébuleuses, pulsars et trous noirs."
+      },
+      "olympus": {
+        "name": "Olympus",
+        "intro": "Les dieux grecs du mont Olympe. Ajouté dans la version 1.2.0."
+      },
+      "bestiary": {
+        "name": "Bestiary",
+        "intro": "Les créatures mythiques, de la plus faible à la plus forte. Ajouté dans la version 1.2.0."
+      },
+      "heliopolis": {
+        "name": "Heliopolis",
+        "intro": "Les dieux égyptiens, jusqu'à Ra, le roi des dieux. Chacun est dessiné comme une image."
+      },
+      "machina": {
+        "name": "Machina",
+        "intro": "La technologie du futur, des tubes au néon à une machine qui pense."
+      },
+      "omega": {
+        "name": "Omega",
+        "intro": "La fin de l'univers, des étoiles mourantes à l'Horizon des événements, la dernière planète du jeu."
+      }
+    },
+    "planets": {
+      "ferros": {
+        "name": "Ferros",
+        "text": "La première planète : des profondeurs brun foncé, un manteau rouge rouille et une surface orange poussiéreuse."
+      },
+      "sylva": {
+        "name": "Sylva",
+        "text": "La planète de la nature, du vert forêt profond au vert lime."
+      },
+      "maris": {
+        "name": "Maris",
+        "text": "La planète de l'eau, des profondeurs marine aux hauts-fonds turquoise."
+      },
+      "zephyra": {
+        "name": "Zephyra",
+        "text": "La planète du vent, du gris-bleu de l'orage au blanc des nuages."
+      },
+      "ignis": {
+        "name": "Ignis",
+        "text": "La planète du feu, des braises aux flammes vives."
+      },
+      "glacia": {
+        "name": "Glacia",
+        "text": "La planète de la glace, du bleu acier profond au blanc givré."
+      },
+      "fulmen": {
+        "name": "Fulmen",
+        "text": "La planète de la foudre : une nuit d'orage bordée de jaune électrique."
+      },
+      "magmos": {
+        "name": "Magmos",
+        "text": "La planète de la lave : une croûte de basalte sur de l'orange en fusion."
+      },
+      "umbra": {
+        "name": "Umbra",
+        "text": "La planète de l'ombre, du presque noir au violet profond."
+      },
+      "iris": {
+        "name": "Iris",
+        "text": "La planète de la lumière, qui porte le nom de la déesse de l'arc-en-ciel : un arc-en-ciel complet, du violet au rouge. C'est aussi l'icône du jeu."
+      },
+      "amethys": {
+        "name": "Amethys",
+        "text": "La planète d'améthyste, du violet profond au rose."
+      },
+      "cuprum": {
+        "name": "Cuprum",
+        "text": "La planète de cuivre, du cuivre foncé à une patine turquoise."
+      },
+      "hematis": {
+        "name": "Hematis",
+        "text": "La planète de fer, du gris fer foncé au rouge rouille."
+      },
+      "smaragda": {
+        "name": "Smaragda",
+        "text": "La planète d'émeraude, du vert profond à l'émeraude éclatante."
+      },
+      "sapphira": {
+        "name": "Sapphira",
+        "text": "La planète de saphir, du bleu profond au bleu clair."
+      },
+      "rubis": {
+        "name": "Rubis",
+        "text": "La planète de rubis, du rouge profond à un rouge rosé éclatant."
+      },
+      "obsidia": {
+        "name": "Obsidia",
+        "text": "La planète d'obsidienne : du verre noir aux reflets gris-violet."
+      },
+      "jada": {
+        "name": "Jada",
+        "text": "La planète de jade, toute en verts doux."
+      },
+      "argenta": {
+        "name": "Argenta",
+        "text": "La planète d'argent, de l'acier foncé à l'argent brillant."
+      },
+      "aurum": {
+        "name": "Aurum",
+        "text": "La planète d'or, la dernière des minéraux."
+      },
+      "sun": {
+        "name": "Soleil",
+        "text": "Notre étoile : un cœur chauffé à blanc et une couronne orange."
+      },
+      "mercury": {
+        "name": "Mercure",
+        "text": "La planète la plus proche du Soleil, en roche grise."
+      },
+      "venus": {
+        "name": "Vénus",
+        "text": "Enveloppée d'épais nuages jaunâtres."
+      },
+      "earth": {
+        "name": "Terre",
+        "text": "Chez nous : des océans bleus et des terres vertes autour d'un noyau vert."
+      },
+      "mars": {
+        "name": "Mars",
+        "text": "La planète rouge, couverte de poussière."
+      },
+      "jupiter": {
+        "name": "Jupiter",
+        "text": "La géante gazeuse, en bandes crème et brunes."
+      },
+      "saturn": {
+        "name": "Saturne",
+        "text": "La géante aux anneaux, en or pâle."
+      },
+      "uranus": {
+        "name": "Uranus",
+        "text": "La géante de glace, en cyan pâle."
+      },
+      "neptune": {
+        "name": "Neptune",
+        "text": "La planète la plus lointaine, en bleu profond."
+      },
+      "pluto": {
+        "name": "Pluton",
+        "text": "La planète naine, en glace beige et brune."
+      },
+      "khoros": {
+        "name": "Khoros",
+        "text": "Un noyau sombre sous un anneau rouge et une surface orange brûlante."
+      },
+      "axioma": {
+        "name": "Axioma",
+        "text": "Des profondeurs sarcelle foncé qui montent vers des anneaux menthe éclatants."
+      },
+      "rosalia": {
+        "name": "Rosalia",
+        "text": "Un rose doux, de plus en plus lumineux vers son cœur rose."
+      },
+      "black-hole": {
+        "name": "Black Hole",
+        "text": "Un bleu marine profond qui se perd dans le noir pur."
+      },
+      "arrakis": {
+        "name": "Arrakis",
+        "text": "Un cramoisi sombre autour d'un noyau doré et chaleureux."
+      },
+      "oriole": {
+        "name": "Oriole",
+        "text": "De minces anneaux cyan qui brillent dans le noir."
+      },
+      "vernalis": {
+        "name": "Vernalis",
+        "text": "Un cœur rose sous des verts printaniers et des jaunes chauds."
+      },
+      "alya": {
+        "name": "Alya",
+        "text": "Une brume violette autour d'un cœur d'ambre."
+      },
+      "beatrix": {
+        "name": "Beatrix",
+        "text": "De larges anneaux d'or et de rose."
+      },
+      "caeko": {
+        "name": "Caeko",
+        "text": "Un cœur rouge dans un or sablonneux, bordé de lavande."
+      },
+      "aurora": {
+        "name": "Aurora",
+        "text": "Des rideaux verts et magenta dans la nuit."
+      },
+      "cometa": {
+        "name": "Cometa",
+        "text": "Une comète, de la roche sombre à la queue glacée."
+      },
+      "nebula": {
+        "name": "Nebula",
+        "text": "Une poussière violette éclairée de rose et de bleu."
+      },
+      "pulsar": {
+        "name": "Pulsar",
+        "text": "Un bleu marine traversé d'un faisceau cyan."
+      },
+      "quasar": {
+        "name": "Quasar",
+        "text": "Du magenta à l'or flamboyant."
+      },
+      "nova": {
+        "name": "Nova",
+        "text": "Un cœur brillant et une onde de choc rouge."
+      },
+      "eclipse": {
+        "name": "Eclipse",
+        "text": "Un disque noir à la couronne dorée."
+      },
+      "galaxia": {
+        "name": "Galaxia",
+        "text": "Une galaxie : un centre lumineux qui s'estompe en bras bleus."
+      },
+      "singularis": {
+        "name": "Singularis",
+        "text": "Un trou noir : tout noir, avec un disque d'accrétion brûlant."
+      },
+      "genesis": {
+        "name": "Genesis",
+        "text": "La fin de Deep Space, du blanc à l'or."
+      },
+      "demeter": {
+        "name": "Demeter",
+        "text": "Déesse des moissons : terre sombre, champs verts et blé mûr."
+      },
+      "hermes": {
+        "name": "Hermes",
+        "text": "Dieu des voyages et des messages : de l'acier et de l'argent jusqu'au plein ciel."
+      },
+      "aphrodite": {
+        "name": "Aphrodite",
+        "text": "Déesse de l'amour : perle et rose, née de l'écume de la mer."
+      },
+      "artemis": {
+        "name": "Artemis",
+        "text": "Déesse de la lune et de la chasse : du bleu nuit à l'argent du clair de lune."
+      },
+      "apollo": {
+        "name": "Apollo",
+        "text": "Dieu du soleil et de la musique : de l'orange à l'or éclatant et au jaune pâle."
+      },
+      "athena": {
+        "name": "Athena",
+        "text": "Déesse de la sagesse : vert olive, gris chouette et argent."
+      },
+      "ares": {
+        "name": "Ares",
+        "text": "Dieu de la guerre : rouge vif et or."
+      },
+      "poseidon": {
+        "name": "Poseidon",
+        "text": "Dieu de la mer : du bleu des abysses au turquoise et à l'écume blanche."
+      },
+      "hades": {
+        "name": "Hades",
+        "text": "Dieu des enfers : noir, violet spectral et flammes vert pâle."
+      },
+      "zeus": {
+        "name": "Zeus",
+        "text": "Roi des dieux : de l'indigo d'orage à l'or et aux éclairs blancs."
+      },
+      "pegasus": {
+        "name": "Pegasus",
+        "text": "Le cheval ailé : du bleu ciel aux ailes blanches."
+      },
+      "unicorn": {
+        "name": "Unicorn",
+        "text": "La licorne : du blanc perle à un arc-en-ciel pastel."
+      },
+      "griffin": {
+        "name": "Griffin",
+        "text": "Le griffon : des plumes brunes et fauves jusqu'à l'or."
+      },
+      "minotaur": {
+        "name": "Minotaur",
+        "text": "Le minotaure : le gris pierre du labyrinthe, le bronze, puis le rouge."
+      },
+      "basilisk": {
+        "name": "Basilisk",
+        "text": "Le basilic : du vert foncé au vert venin, avec un regard jaune."
+      },
+      "chimera": {
+        "name": "Chimera",
+        "text": "La chimère : orange du lion, brun de la chèvre et vert du serpent."
+      },
+      "hydra": {
+        "name": "Hydra",
+        "text": "L'hydre : du noir des marais au turquoise et au vert poison."
+      },
+      "kraken": {
+        "name": "Kraken",
+        "text": "Noir d'encre, violet profond et turquoise des mers."
+      },
+      "phoenix": {
+        "name": "Phoenix",
+        "text": "Le phénix : des braises aux flammes et à l'or."
+      },
+      "dragon": {
+        "name": "Dragon",
+        "text": "La créature la plus forte de toutes : écailles noires, cramoisi et or en fusion."
+      },
+      "bastet": {
+        "name": "Bastet",
+        "text": "La déesse chatte : un pelage tigré d'ambre et de brun, avec un collier d'or."
+      },
+      "thoth": {
+        "name": "Thoth",
+        "text": "Dieu de l'écriture et de la lune : une lune d'argent dans un ciel bleu nuit, bordée de papyrus."
+      },
+      "hathor": {
+        "name": "Hathor",
+        "text": "Son disque solaire rouge, une large bande de turquoise et un contour de cuivre."
+      },
+      "sobek": {
+        "name": "Sobek",
+        "text": "Le Nil vu du ciel : l'eau bleue, les rives vertes, puis le désert."
+      },
+      "anubis": {
+        "name": "Anubis",
+        "text": "Un chacal noir sous une coiffe à rayures d'or et de lapis."
+      },
+      "isis": {
+        "name": "Isis",
+        "text": "Sirius, l'étoile brillante, dans une nuit de lapis, enveloppée de plumes turquoise et or."
+      },
+      "horus": {
+        "name": "Horus",
+        "text": "L'œil d'Horus : une pupille noire, un iris d'or, le blanc de l'œil et un trait de khôl."
+      },
+      "set": {
+        "name": "Set",
+        "text": "Le désert rouge et brûlant, avalé par une tempête sombre où passe un éclair rouge."
+      },
+      "osiris": {
+        "name": "Osiris",
+        "text": "La vie verte qui pousse dans la terre noire, des bandes d'or et de lapis, et une couronne blanche."
+      },
+      "ra": {
+        "name": "Ra",
+        "text": "Le roi soleil : un disque solaire aveuglant cerclé de rouge, au contour d'or."
+      },
+      "neon": {
+        "name": "Neon",
+        "text": "Des tubes magenta et cyan qui brillent au-dessus d'une rue sombre."
+      },
+      "chrome": {
+        "name": "Chrome",
+        "text": "Une boule miroir : un reflet blanc, un horizon sombre et net, et un bord brillant."
+      },
+      "circuit": {
+        "name": "Circuit",
+        "text": "Une puce noire aux broches dorées sur une carte verte aux pistes de cuivre."
+      },
+      "hologram": {
+        "name": "Hologram",
+        "text": "Un film chatoyant de cyan, de violet et de rose."
+      },
+      "plasma": {
+        "name": "Plasma",
+        "text": "Une boule à plasma : un cœur chauffé à blanc, des filaments magenta et du verre sombre."
+      },
+      "nanite": {
+        "name": "Nanite",
+        "text": "Un essaim de métal liquide : des vagues d'argent et de graphite aux reflets turquoise."
+      },
+      "mainframe": {
+        "name": "Mainframe",
+        "text": "Un vieil écran vert traversé de lignes de balayage sombres."
+      },
+      "fusion": {
+        "name": "Fusion",
+        "text": "Un réacteur : une étoile bleu-blanc retenue par deux anneaux brillants dans une coque d'acier."
+      },
+      "quantum": {
+        "name": "Quantum",
+        "text": "Des franges violettes et turquoise, de plus en plus fines vers le bord."
+      },
+      "nexus": {
+        "name": "Nexus",
+        "text": "La dernière machine : un esprit blanc-violet qui brille dans une coque sombre."
+      },
+      "red-giant": {
+        "name": "Géante rouge",
+        "text": "Une étoile mourante : un petit cœur brûlant dans un corps rouge et gonflé, entouré de l'enveloppe qu'elle a perdue."
+      },
+      "white-dwarf": {
+        "name": "Naine blanche",
+        "text": "Ce qui reste de l'étoile : un minuscule point blanc dans un anneau de gaz turquoise et rouge."
+      },
+      "dark-matter": {
+        "name": "Matière noire",
+        "text": "Invisible, sauf quelques filets pâles de lumière déviée dans une brume violette."
+      },
+      "dark-energy": {
+        "name": "Énergie noire",
+        "text": "L'espace qui s'étire : des anneaux cyan, de plus en plus loin les uns des autres."
+      },
+      "entropy": {
+        "name": "Entropie",
+        "text": "Des taches délavées de toutes les couleurs, qui s'usent en cendre grise."
+      },
+      "void": {
+        "name": "Vide",
+        "text": "Rien du tout : du noir pur dans un mince contour pâle."
+      },
+      "heat-death": {
+        "name": "Mort thermique",
+        "text": "La dernière chaleur qui s'éteint : un seul anneau de braise terne dans un gris froid."
+      },
+      "big-rip": {
+        "name": "Big Rip",
+        "text": "L'espace qui se déchire : des morceaux cramoisis séparés par des fissures noires qui s'élargissent."
+      },
+      "big-crunch": {
+        "name": "Big Crunch",
+        "text": "Tout retombe vers le centre : des anneaux orange et or comprimés en un point chauffé à blanc."
+      },
+      "event-horizon": {
+        "name": "Horizon des événements",
+        "text": "La toute dernière planète : un cœur noir dans un disque d'accrétion lumineux et un anneau de lumière bleu-blanc."
+      }
+    }
+  },
+  "patchNotes": {
+    "title": "Notes de mise à jour – Planet Builder Idle",
+    "description": "Toutes les mises à jour de Planet Builder Idle : 30 nouvelles planètes et un nouvel arbre de compétences dans la 1.3, les défis et l'achat auto dans la 1.2.0, le prestige et l'arbre de compétences dans la 1.1.0, et plus encore.",
+    "shareTitle": "Notes de mise à jour – Planet Builder Idle",
+    "shareDescription": "Toutes les mises à jour de Planet Builder Idle : 30 nouvelles planètes et un nouvel arbre de compétences dans la 1.3, les défis et l'achat auto dans la 1.2.0, le prestige et l'arbre de compétences dans la 1.1.0, et plus encore.",
+    "heading": "Notes de mise à jour de Planet Builder Idle",
+    "lead": "Ce qui a changé dans chaque version de Planet Builder Idle, de la plus récente à la plus ancienne. Rejoignez le <a href=\"{discord}\">Discord</a> pour être au courant des mises à jour en premier et nous dire ce que vous aimeriez voir ensuite.",
+    "pageName": "Notes de mise à jour de Planet Builder Idle",
+    "version": "Version {version} : {title}",
+    "fixes": "Corrections de bogues",
+    "releases": {
+      "1.3.1": {
+        "title": "Dernière ligne droite et une fin de partie plus rapide",
+        "status": "Sortie sur Google Play pour tout le monde",
+        "changes": [
+          "Une nouvelle compétence, Dernière ligne droite : une fois la planète 95 terminée, vos ouvriers construisent les dernières planètes jusqu'à ×16 plus vite",
+          "Les derniers systèmes stellaires se construisent plus vite",
+          "La Puissance critique est plus forte : chaque niveau multiplie aussi tout le multiplicateur critique par ×1,1, bonus de Critiques seulement compris",
+          "Les récompenses de Critiques seulement grandissent plus vite : multiplicateur critique +20, +40, +80, +160 et +320",
+          "Les séries critiques sont plus faibles : chaque critique d'affilée double maintenant le précédent",
+          "Le message « Nouveautés » montre aussi les notes de la mise à jour que vous avez manquée",
+          "La récompense du Speedrun dit maintenant qu'elle ajoute des niveaux à Niveaux supérieurs"
+        ],
+        "fixes": [
+          "Les gains d'absence n'affichent plus 0 quand vous avez bien plus d'argent que ce que vous avez gagné, et le message montre ce que l'achat auto a dépensé",
+          "Les touchers par seconde et le temps du jeu ne sautent plus quand l'heure du téléphone change"
+        ]
+      },
+      "1.3.0": {
+        "title": "30 nouvelles planètes, de nouveaux défis et un nouvel arbre de compétences",
+        "status": "Sortie d'abord pour une partie des joueurs, puis pour tout le monde avec la 1.3.1",
+        "changes": [
+          "30 nouvelles planètes dans trois nouveaux systèmes stellaires : <a href=\"{planets}#heliopolis\">Heliopolis</a>, <a href=\"{planets}#machina\">Machina</a> et <a href=\"{planets}#omega\">Omega</a>, jusqu'à l'Horizon des événements",
+          "Deux nouveaux défis : Critiques seulement et Ultra fauché",
+          "Chaque défi a maintenant 5 paliers, avec de nouvelles récompenses",
+          "Sacrifice auto et prestige auto, gagnés dans le défi Travail manuel",
+          "Un nouvel arbre de compétences avec 12 nouvelles compétences : tous les arbres ont été réinitialisés et toute la Poussière planétaire dépensée est rendue",
+          "Les ouvriers gardent toute leur XP et tous leurs bonus; ceux qui dépassent le niveau maximum travaillent au niveau maximum jusqu'à ce que Niveaux supérieurs l'augmente",
+          "Tout le jeu a été rééquilibré, de la planète 1 à la planète 100",
+          "Un cadeau de remerciement : revenu ×2 pendant vos 4 prochaines heures de jeu"
+        ],
+        "fixes": []
+      },
+      "1.2.1": {
+        "title": "Maintenant en français",
+        "status": "Sortie sur Google Play",
+        "changes": [
+          "Le jeu est maintenant en français : il suit la langue du téléphone, ou choisissez-la dans Paramètres › Langue",
+          "Glissez d'une planète à l'autre avec les améliorations de planète ouvertes",
+          "Les améliorations de planète affichent les revenus de la planète par seconde et par toucher",
+          "Rejoignez notre Discord depuis l'onglet Prestige",
+          "<a href=\"{privacy}\">Politique de confidentialité</a> dans les Paramètres : les rapports de plantage et les statistiques de jeu nous aident à corriger les bogues et à améliorer le jeu"
+        ],
+        "fixes": [
+          "Achat auto plus fluide juste après un prestige",
+          "Glisser d'une planète à l'autre ne bloque plus après des touchers très rapides",
+          "Le message des nouveaux bonus d'ouvrier disparaît maintenant après 5 secondes"
+        ]
+      },
+      "1.2.0": {
+        "title": "Les défis, l'achat auto et deux nouveaux systèmes stellaires",
+        "status": "Sortie sur Google Play",
+        "changes": [
+          "Défis : 5 parties aux règles spéciales avec des récompenses permanentes, ouverts une fois la planète 20 terminée",
+          "Achat auto des améliorations de planète, des améliorations permanentes et des ouvriers, gagné dans le défi Travail manuel",
+          "20 nouvelles planètes dans deux nouveaux systèmes stellaires : Olympus et Bestiary",
+          "Sauvegarde en ligne avec Google Play Jeux",
+          "Une étoile sur la barre des améliorations de planète une fois la planète maîtrisée",
+          "Un message « Nouveautés » après chaque mise à jour, avec un lien vers le Discord"
+        ],
+        "fixes": [
+          "Le bouton Voyager ne s'arrête plus une planète trop tôt quand les planètes se terminent rapidement",
+          "Les récompenses de pub ne se jouent plus derrière une pub encore ouverte",
+          "Le message de retour tient à l'écran quand beaucoup de planètes ont été terminées en votre absence",
+          "Le résultat d'un sacrifice tient à l'écran quand un ouvrier gagne beaucoup de bonus d'un coup"
+        ]
+      },
+      "1.1.1": {
+        "title": "Acheter ×1, ×5, ×25 ou Max",
+        "status": "Sortie sur Google Play pour tout le monde",
+        "changes": [
+          "Achetez les améliorations par ×1, ×5, ×25 ou Max",
+          "Rejoignez notre Discord depuis les Paramètres",
+          "L'Accueil chaleureux se combine maintenant avec le boost de pub ×2 : revenu ×4 (2 h max)",
+          "L'Argent de départ grandit beaucoup plus vite à chaque niveau et coûte moins cher",
+          "La Récolte coûte moins cher, la Synergie coûte plus cher",
+          "Placement auto : une nouvelle place va à votre meilleur ouvrier au repos",
+          "L'Élan affiche son icône dans l'onglet Planète",
+          "Texte plus clair pour Travail par niveau",
+          "Planètes 35 à 40 : les choix de l'équipe"
+        ],
+        "fixes": []
+      },
+      "1.1.0": {
+        "title": "Le prestige, l'arbre de compétences et 50 planètes",
+        "status": "Test fermé",
+        "changes": [
+          "Prestige : recommencez pour obtenir de la Poussière planétaire, un bonus de revenu permanent",
+          "Arbre de compétences : 27 compétences à acheter avec la Poussière planétaire, dont Toucher auto, les touchers critiques et Élan",
+          "Tirage de poussière : faites tourner la roue pour des ouvriers épiques et la nouvelle rareté Astral",
+          "50 planètes dans 5 systèmes stellaires, avec une liste des planètes par système",
+          "Les ouvriers peuvent dépasser le niveau 100",
+          "Compteur de touchers par seconde",
+          "Réglage des grands nombres : lettres ou notation scientifique",
+          "Équilibrage pour une partie plus longue"
+        ],
+        "fixes": []
+      },
+      "1.0.1": {
+        "title": "Glacia, Ignis et les pubs avec récompense",
+        "status": "Test fermé",
+        "changes": [
+          "Deux nouvelles planètes : Glacia la glacée et Ignis la brûlante",
+          "Pubs facultatives avec récompense : doublez vos gains à votre retour, un boost de revenu ×2 et des tirages d'ouvriers gratuits",
+          "L'argent et les plantes par seconde affichés en haut de l'écran",
+          "Toucher avec plusieurs doigts ne perd plus de touchers",
+          "Les améliorations de planète se ferment d'un seul toucher",
+          "Une page de planète plus épurée",
+          "Équilibrage : des ouvriers plus forts, de plus grosses récompenses de maîtrise, une Récolte plus chère et un nouveau bonus de vitesse de travail"
+        ],
+        "fixes": []
+      },
+      "1.0.0": {
+        "title": "La première version",
+        "status": "Test fermé",
+        "changes": [
+          "Cinq planètes à bâtir cellule par cellule, de Ferros à Iris",
+          "Améliorations de planète, améliorations permanentes et maîtrise des planètes",
+          "Des plantes et des ouvriers robots avec des raretés, des niveaux et des sacrifices",
+          "Une progression en votre absence, avec un message à votre retour"
+        ],
+        "fixes": []
+      }
+    }
+  },
+  "socials": {
+    "title": "Communauté et réseaux sociaux – Planet Builder Idle",
+    "description": "Rejoignez le Discord de Planet Builder Idle, regardez la bande-annonce et les Shorts de développement sur YouTube, ou écrivez au développeur.",
+    "shareTitle": "Communauté et réseaux sociaux – Planet Builder Idle",
+    "shareDescription": "Rejoignez le Discord de Planet Builder Idle, regardez la bande-annonce et les Shorts de développement sur YouTube, ou écrivez au développeur.",
+    "heading": "Communauté et réseaux sociaux de Planet Builder Idle",
+    "lead": "Discutez avec les autres joueurs et le développeur, suivez les vidéos de développement sur YouTube, Instagram et TikTok, et soyez au courant de chaque mise à jour en premier.",
+    "pageName": "Communauté et réseaux sociaux de Planet Builder Idle",
+    "cards": {
+      "discord": {
+        "title": "Discord",
+        "text": "Le serveur de Planet Builder Idle : discutez avec les joueurs, montrez vos planètes, signalez des bogues et proposez des idées. Les notes de mise à jour y sont publiées en premier."
+      },
+      "youtube": {
+        "title": "YouTube · @SimonDery-Games",
+        "text": "La bande-annonce, des Shorts de développement et des classements de planètes, en anglais."
+      },
+      "instagram": {
+        "title": "Instagram · @simondery.games",
+        "text": "Des Reels de planètes en construction, les nouveautés et les coulisses."
+      },
+      "tiktok": {
+        "title": "TikTok · @simondery.games",
+        "text": "De courts extraits du jeu."
+      },
+      "email": {
+        "title": "Courriel",
+        "text": "games.simondery@gmail.com, pour les questions, les commentaires ou la presse."
+      },
+      "play": {
+        "title": "Google Play",
+        "text": "Téléchargez le jeu et laissez un avis si vous l'aimez."
+      }
+    },
+    "videosTitle": "Dernières vidéos",
+    "trailerCaption": "Bande-annonce"
+  },
+  "cta": {
+    "title": "Bâtissez ces planètes vous-même",
+    "text": "Planet Builder Idle est gratuit sur Google Play. Bientôt sur iOS."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité – Planet Builder Idle",
+    "description": "Quels renseignements personnels Planet Builder Idle utilise, pourquoi, qui les reçoit, combien de temps ils sont conservés, ainsi que vos choix et vos droits.",
+    "shareTitle": "Politique de confidentialité – Planet Builder Idle",
+    "shareDescription": "Quels renseignements personnels Planet Builder Idle utilise, pourquoi, qui les reçoit, combien de temps ils sont conservés, ainsi que vos choix et vos droits.",
+    "pageName": "Politique de confidentialité de Planet Builder Idle"
+  }
+}

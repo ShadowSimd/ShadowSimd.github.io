@@ -1,0 +1,851 @@
+{
+  "language": {
+    "code": "en",
+    "htmlLang": "en",
+    "ogLocale": "en_US",
+    "name": "English",
+    "thousands": ",",
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "date": "{month} {day}, {year}",
+    "monthOnly": "{month} {year}"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "mainNav": "Main",
+    "footerNav": "Footer",
+    "home": "Home",
+    "planets": "Planets",
+    "patchNotes": "Patch notes",
+    "socials": "Socials",
+    "privacy": "Privacy policy",
+    "getIt": "Get it on Google Play",
+    "joinDiscord": "Join the Discord",
+    "questions": "Questions or feedback?",
+    "legal": "Simon Déry. Planet Builder Idle is an independent game. Google Play is a trademark of Google LLC.",
+    "graphicAlt": "Planet Builder Idle – the game's title over five colourful planets",
+    "playShort": "Play the Short: {title}",
+    "playTrailer": "Play the Planet Builder Idle trailer",
+    "trailerAlt": "Planet Builder Idle trailer",
+    "shortAlt": "{title} – Planet Builder Idle Short"
+  },
+  "home": {
+    "title": "Planet Builder Idle – Idle planet building game for Android",
+    "description": "Planet Builder Idle is a free idle game for Android: tap to build {planetCount} planets cell by cell, hire robot workers, prestige for Planet Dust and take on challenges.",
+    "shareTitle": "Planet Builder Idle – Idle planet building game",
+    "shareDescription": "Tap to build {planetCount} planets cell by cell, hire robot workers, prestige for Planet Dust and take on challenges. Free on Google Play.",
+    "lead": "An idle planet building game for Android. Tap to build planets cell by cell, hire robot workers to build for you, and prestige for Planet Dust across {planetCount} worlds in {systemCount} star systems.",
+    "soon": "iOS coming soon",
+    "iconAlt": "Planet Builder Idle app icon: the rainbow planet Iris",
+    "heroAlt": "Planet Builder Idle – Singularis, a black planet with a burning accretion disc, fully built",
+    "facts": [
+      "Free, no in-app purchases",
+      "Plays offline",
+      "In English and French",
+      "{planetCount} planets",
+      "Optional rewarded ads only"
+    ],
+    "aboutTitle": "What is Planet Builder Idle?",
+    "about": [
+      "Planet Builder Idle is a free idle game for Android phones and tablets. It starts with a single glowing core in an empty void. Every tap adds a cell, and ring by ring, your planet takes shape. Every built cell earns money, and every finished planet keeps earning while you move on to the next one, bigger and harder to build.",
+      "Money buys upgrades for each planet and permanent boosts. Finish your first planet to unlock plants and robot workers, who orbit the planet and build it for you. Later, prestige for Planet Dust to boost your income for good and grow a skill tree, spin the Dust draw for Astral workers, and take on challenges with their own rules. It is a relaxing, satisfying incremental game that you play at your own pace, made by solo indie developer Simon Déry."
+    ],
+    "featuresTitle": "Features",
+    "featuresIntro": "Everything you can do in Planet Builder Idle, from the first tap to the last of its {planetCount} planets.",
+    "features": {
+      "build": {
+        "title": "Build planets cell by cell",
+        "text": "Tap anywhere to build. Thousands of tiny cells fill each planet from the core outward, and every built cell earns money.",
+        "alt": "Planet Builder Idle – Ferros, the rusty first planet"
+      },
+      "planets": {
+        "title": "{planetCount} planets in {systemCount} star systems",
+        "text": "From rusty Ferros through the elements, rare minerals and our own solar system, into deep space, among Greek gods, mythical creatures and Egyptian gods, through future machines to the end of the universe. <a href=\"{planets}\">See every planet</a>.",
+        "alt": "Planet Builder Idle – the Earth planet"
+      },
+      "upgrade": {
+        "title": "Upgrade and master",
+        "text": "Buy upgrades for each planet and permanent boosts. Max a planet's 4 upgrades to master it: each mastered planet boosts all your income and plants.",
+        "alt": "Planet Builder Idle – Aurum, the gold planet"
+      },
+      "workers": {
+        "title": "Hire robot workers",
+        "text": "Draw workers of four rarities with random bonuses. Watch them orbit the planet and build, level them up, and sacrifice spares to train your best.",
+        "alt": "Planet Builder Idle – Pulsar, a navy planet with a cyan beam"
+      },
+      "prestige": {
+        "title": "Prestige and the skill tree",
+        "text": "Start over for Planet Dust: every grain boosts your income for good. Spend it on {skillCount} skills: Auto-tap, critical taps and crit streaks, Momentum, Blueprints and more.",
+        "alt": "Planet Builder Idle – Nebula, violet dust lit pink and blue"
+      },
+      "dustDraw": {
+        "title": "The Dust draw and Astral workers",
+        "text": "Spin the Dust draw wheel for epic and legendary workers, with a growing chance at an Astral one, the rarest of all.",
+        "alt": "Planet Builder Idle – Phoenix, embers to flames and gold"
+      },
+      "challenges": {
+        "title": "Challenges and automation",
+        "text": "{challengeCount} challenges with special rules and {tierCount} tiers each. Their permanent rewards include auto-buy, auto-sacrifice and auto-prestige.",
+        "alt": "Planet Builder Idle – Zeus, storm indigo with gold lightning"
+      },
+      "away": {
+        "title": "Keeps growing while away",
+        "text": "Your planets keep working while the game is closed. Come back to collect what they built, with no account and no internet needed. An optional cloud save keeps your progress safe.",
+        "alt": "Planet Builder Idle – Umbra, a shadow planet in deep purple"
+      }
+    },
+    "screenshotsTitle": "Screenshots",
+    "screenshotsIntro": "Swipe through the game on a phone.",
+    "screenshots": {
+      "iris": {
+        "caption": "Iris, the rainbow planet, complete",
+        "alt": "Planet Builder Idle – the rainbow planet Iris fully built, with its income per second"
+      },
+      "team": {
+        "caption": "Workers orbiting Singularis",
+        "alt": "Planet Builder Idle – robot workers orbiting the black planet Singularis while they build it"
+      },
+      "workers": {
+        "caption": "Robot workers and their bonuses",
+        "alt": "Planet Builder Idle – the Workers tab with rare and common robot workers, their levels and bonuses"
+      },
+      "upgrades": {
+        "caption": "Permanent upgrades",
+        "alt": "Planet Builder Idle – permanent upgrades: Global income, Tap strength, Away speed and Away time"
+      },
+      "prestige": {
+        "caption": "Prestige for Planet Dust",
+        "alt": "Planet Builder Idle – prestige animation turning a green planet into Planet Dust"
+      },
+      "skillTree": {
+        "caption": "The skill tree",
+        "alt": "Planet Builder Idle – the skill tree map, bought with Planet Dust"
+      },
+      "challenges": {
+        "caption": "Challenges and their rewards",
+        "alt": "Planet Builder Idle – the Challenges tab: Manual Labour and its {tierCount} tiers of rewards"
+      },
+      "dustDraw": {
+        "caption": "The Dust draw wheel",
+        "alt": "Planet Builder Idle – the Dust draw wheel with the chance of an Astral worker"
+      }
+    },
+    "videosTitle": "Videos",
+    "videosIntro": "The trailer and the latest Shorts from the <a href=\"{youtube}\">YouTube channel</a>.",
+    "trailerCaption": "Trailer: tap, build planets, hire workers, prestige",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "question": "What is Planet Builder Idle?",
+        "answer": "Planet Builder Idle is a free idle (incremental) game for Android made by indie developer Simon Déry. You start with a single glowing core in an empty void and tap to build a planet cell by cell, ring by ring. Built cells earn money, money buys upgrades, robot workers build for you, and every finished planet keeps earning while you move on to the next, bigger one: {planetCount} planets across {systemCount} star systems."
+      },
+      {
+        "question": "How many planets are there in Planet Builder Idle?",
+        "answer": "There are {planetCount} planets in {systemCount} star systems of 10: Origin (the elements), Geode (minerals), the Solar System (from the Sun to Pluto), Frontier (the dev team's picks), Deep Space, Olympus (the Greek gods), Bestiary (mythical creatures), Heliopolis (the Egyptian gods), Machina (future technology) and Omega (the end of the universe). Planets grow from about 2,000 cells to 15,600 cells within each system, and every planet takes more work per cell than the one before. <a href=\"{planets}\">See all {planetCount} planets</a>."
+      },
+      {
+        "question": "How do I unlock workers?",
+        "answer": "Finish your first planet, Ferros. That unlocks plants, a second currency grown by finished planets, and robot workers, which you draw with plants. Workers come in four rarities (common, rare, epic and legendary) with random bonuses such as more income, stronger taps, more plants, cheaper upgrades, bigger harvests or faster work. Working robots build your newest planet, gain experience, and get a new bonus every 25 levels. Spare workers can be sacrificed to level up your best ones."
+      },
+      {
+        "question": "How does prestige work in Planet Builder Idle?",
+        "answer": "Prestige unlocks once you finish the third planet, Maris. Prestiging starts your run over (money, plants, planets and upgrades reset) in exchange for Planet Dust. You get more Planet Dust for every cell built, far more on later planets and star systems, and more again on mastered planets. All the Planet Dust you ever earn boosts your income for good: 3 Planet Dust doubles it and 99 multiplies it by 10. You also spend Planet Dust on a skill tree of {skillCount} skills in 5 branches, such as Auto-tap, critical taps and crit streaks, Momentum, luckier draws, higher worker levels and Harvest drones. Your workers, skills and Planet Dust are kept."
+      },
+      {
+        "question": "How do I get Astral workers?",
+        "answer": "Astral is the rarest worker rarity and only comes from the Dust draw, a wheel you unlock in the skill tree and spin with Planet Dust. Every Dust draw gives at least an epic worker. The Astral chance starts at 0.5% and grows by 10% with every Dust draw that is not Astral, so an Astral worker is guaranteed by the 57th draw at the latest; the chance then starts over. You also get 2 free Dust draws by watching optional ads, with one coming back every 12 hours. Skills can make the chance grow faster (Astral calling) and bring free draws back sooner (Faster free Dust draws). An Astral worker does 50 times the work of a common one and has 4 strong bonuses."
+      },
+      {
+        "question": "Does Planet Builder Idle work offline?",
+        "answer": "Yes. The game plays offline and needs no account. Your progress is saved on your phone and, if you use Google Play Games, also in the cloud, so you can get it back on another phone. While the game is closed, your planets and workers keep working: when you come back, the game replays your time away at a reduced speed and shows what you earned. Upgrades and the skill tree make that away time last longer and run faster. Only the optional ads and the cloud save need an internet connection."
+      },
+      {
+        "question": "Is Planet Builder Idle free?",
+        "answer": "Yes. Planet Builder Idle is free to download and play, with no in-app purchases. Ads are optional rewarded ads that you choose to watch: double your welcome-back gains, a ×2 income boost, free worker draws, free Dust draws or double Planet Dust on a prestige. No ad ever interrupts your game."
+      },
+      {
+        "question": "Is Planet Builder Idle on iPhone?",
+        "answer": "Not yet. Planet Builder Idle is available on Android through Google Play, and an iOS version is planned. Join the <a href=\"{discord}\">Discord</a> or follow the <a href=\"{youtube}\">YouTube channel</a> to hear when it comes out."
+      },
+      {
+        "question": "What languages is Planet Builder Idle in?",
+        "answer": "English and French. The game follows your phone's language, and you can pick one yourself in Settings › Language."
+      },
+      {
+        "question": "What are challenges in Planet Builder Idle?",
+        "answer": "Challenges open once you finish planet 20. Each of the {challengeCount} challenges is a separate run with special rules and {tierCount} tiers, and completing a tier gives a permanent reward: Manual Labour (no workers) unlocks auto-buy for upgrades and worker draws, then auto-sacrifice and auto-prestige, Hands Off (taps do nothing) strengthens workers' bonuses and taps, Heavy Matter (slow building, high prices) speeds up building, Dust Only (no skill tree, no workers) gives more Planet Dust, Speedrun (one minute of real time) raises the worker level cap, Crit Only (only critical taps count) makes critical taps stronger, and Ultra Broke (every upgrade you buy makes all of them pricier) makes upgrades cheaper. Your main game waits and keeps earning at your away speed during a challenge."
+      },
+      {
+        "question": "What does mastering a planet do?",
+        "answer": "Each planet has 4 upgrades of its own. Finish the planet and max all 4 to master it: every mastered planet multiplies your income by 1.25 and your plants by 1.1, and the bonuses stack. Mastery lasts until your next prestige, which starts your planets over, and mastered planets give more Planet Dust when you do."
+      }
+    ],
+    "ctaTitle": "Start building your first planet",
+    "ctaText": "Free on Google Play. iOS coming soon.",
+    "gameDescription": "A free idle game for Android. Start with a single glowing core in an empty void and tap to build planets cell by cell, ring by ring. Built cells earn money for upgrades, robot workers build for you, and finished planets keep earning: {planetCount} planets across {systemCount} star systems. Prestige for Planet Dust, a skill tree, the Dust draw with Astral workers, {challengeCount} challenges, auto-buy and auto-prestige keep the game going.",
+    "genres": [
+      "Idle",
+      "Incremental",
+      "Clicker",
+      "Simulation"
+    ],
+    "keywords": "planet builder, idle game, incremental game, clicker, tap game, space game, prestige, robot workers",
+    "trailerName": "Planet Builder Idle – Tap. Build planets. Hire workers. Prestige.",
+    "trailerDescription": "Gameplay trailer of Planet Builder Idle: tap to build planets cell by cell, hire workers to build for you, upgrade, prestige for Planet Dust and spin for legendary workers."
+  },
+  "planets": {
+    "title": "All {planetCount} planets – Planet Builder Idle",
+    "description": "Every planet in Planet Builder Idle, from Ferros to the Event Horizon: {planetCount} planets in {systemCount} star systems, from the elements to the Greek and Egyptian gods and the end of the universe.",
+    "shareTitle": "All {planetCount} planets – Planet Builder Idle",
+    "shareDescription": "Every planet in Planet Builder Idle, from Ferros to the Event Horizon: {planetCount} planets in {systemCount} star systems, from the elements to the Greek and Egyptian gods and the end of the universe.",
+    "heading": "All {planetCount} planets of Planet Builder Idle",
+    "lead": "Every planet in the game, fully built, in the order you unlock them: {systemCount} star systems of 10 planets each. Within a system, each planet is bigger than the last, from {cellsMin} cells to {cellsMax}, and each one takes more work per cell than any before it.",
+    "systemsNav": "Star systems",
+    "shareAlt": "Planet Builder Idle – the rainbow planet Iris",
+    "pageName": "All {planetCount} planets of Planet Builder Idle",
+    "systemTitle": "Star system {number}: {name}",
+    "systemRange": "planets {first}–{last}",
+    "planetNumber": "PLANET {number}",
+    "planetAlt": "Planet Builder Idle – {name}, planet {number}, fully built",
+    "cells": "{cells} cells.",
+    "systems": {
+      "origin": {
+        "name": "Origin",
+        "intro": "The elements, from earth and nature to fire, ice, shadow and light. Ferros, the first planet, is where every game starts."
+      },
+      "geode": {
+        "name": "Geode",
+        "intro": "Minerals and gems, from amethyst to gold."
+      },
+      "solar-system": {
+        "name": "Solar System",
+        "intro": "Our own solar system, in order from the Sun to Pluto."
+      },
+      "frontier": {
+        "name": "Frontier",
+        "intro": "The dev team's picks: ten planets designed by the people who make the game."
+      },
+      "deep-space": {
+        "name": "Deep Space",
+        "intro": "Deep space: auroras, comets, nebulae, pulsars and black holes."
+      },
+      "olympus": {
+        "name": "Olympus",
+        "intro": "The Greek gods of Mount Olympus. Added in version 1.2.0."
+      },
+      "bestiary": {
+        "name": "Bestiary",
+        "intro": "Mythical creatures, from the weakest to the strongest. Added in version 1.2.0."
+      },
+      "heliopolis": {
+        "name": "Heliopolis",
+        "intro": "The Egyptian gods, ending with Ra, king of the gods. Each one is drawn as a picture."
+      },
+      "machina": {
+        "name": "Machina",
+        "intro": "Future technology, from glowing neon tubes to a thinking machine."
+      },
+      "omega": {
+        "name": "Omega",
+        "intro": "The end of the universe, from dying stars to the Event Horizon, the last planet of the game."
+      }
+    },
+    "planets": {
+      "ferros": {
+        "name": "Ferros",
+        "text": "The first planet: dark brown depths, a rusty red mantle and a dusty orange surface."
+      },
+      "sylva": {
+        "name": "Sylva",
+        "text": "The nature planet, from deep forest to lime green."
+      },
+      "maris": {
+        "name": "Maris",
+        "text": "The water planet, from navy depths to turquoise shallows."
+      },
+      "zephyra": {
+        "name": "Zephyra",
+        "text": "The wind planet, from storm grey-blue to cloud white."
+      },
+      "ignis": {
+        "name": "Ignis",
+        "text": "The fire planet, from embers to bright flames."
+      },
+      "glacia": {
+        "name": "Glacia",
+        "text": "The ice planet, from deep steel blue to frost white."
+      },
+      "fulmen": {
+        "name": "Fulmen",
+        "text": "The lightning planet: a stormy night with an electric yellow edge."
+      },
+      "magmos": {
+        "name": "Magmos",
+        "text": "The lava planet: a basalt crust over molten orange."
+      },
+      "umbra": {
+        "name": "Umbra",
+        "text": "The shadow planet, from near black to deep purple."
+      },
+      "iris": {
+        "name": "Iris",
+        "text": "The light planet, named after the rainbow goddess: a full rainbow, purple to red. It is also the game's icon."
+      },
+      "amethys": {
+        "name": "Amethys",
+        "text": "The amethyst planet, deep purple to pink."
+      },
+      "cuprum": {
+        "name": "Cuprum",
+        "text": "The copper planet, from dark copper to a teal patina."
+      },
+      "hematis": {
+        "name": "Hematis",
+        "text": "The iron planet, from dark iron grey to rust red."
+      },
+      "smaragda": {
+        "name": "Smaragda",
+        "text": "The emerald planet, from deep green to bright emerald."
+      },
+      "sapphira": {
+        "name": "Sapphira",
+        "text": "The sapphire planet, from deep blue to light blue."
+      },
+      "rubis": {
+        "name": "Rubis",
+        "text": "The ruby planet, from deep red to bright pinkish red."
+      },
+      "obsidia": {
+        "name": "Obsidia",
+        "text": "The obsidian planet: black glass with a violet-grey sheen."
+      },
+      "jada": {
+        "name": "Jada",
+        "text": "The jade planet, in soft greens."
+      },
+      "argenta": {
+        "name": "Argenta",
+        "text": "The silver planet, from dark steel to bright silver."
+      },
+      "aurum": {
+        "name": "Aurum",
+        "text": "The gold planet, the last of the minerals."
+      },
+      "sun": {
+        "name": "Sun",
+        "text": "Our star: a white-hot heart and an orange corona."
+      },
+      "mercury": {
+        "name": "Mercury",
+        "text": "The closest planet to the Sun, in grey rock."
+      },
+      "venus": {
+        "name": "Venus",
+        "text": "Wrapped in thick yellowish clouds."
+      },
+      "earth": {
+        "name": "Earth",
+        "text": "Our home: blue oceans and green land around a green core."
+      },
+      "mars": {
+        "name": "Mars",
+        "text": "The red planet, red and dusty."
+      },
+      "jupiter": {
+        "name": "Jupiter",
+        "text": "The gas giant, in cream and brown bands."
+      },
+      "saturn": {
+        "name": "Saturn",
+        "text": "The ringed giant, in pale gold."
+      },
+      "uranus": {
+        "name": "Uranus",
+        "text": "The ice giant, in pale cyan."
+      },
+      "neptune": {
+        "name": "Neptune",
+        "text": "The farthest planet, in deep blue."
+      },
+      "pluto": {
+        "name": "Pluto",
+        "text": "The dwarf planet, in beige and brown ice."
+      },
+      "khoros": {
+        "name": "Khoros",
+        "text": "A dark core under a red ring and a burning orange surface."
+      },
+      "axioma": {
+        "name": "Axioma",
+        "text": "Dark teal depths rising to bright mint rings."
+      },
+      "rosalia": {
+        "name": "Rosalia",
+        "text": "Soft pink, glowing brighter toward a rose core."
+      },
+      "black-hole": {
+        "name": "Black Hole",
+        "text": "Deep navy fading into pure black."
+      },
+      "arrakis": {
+        "name": "Arrakis",
+        "text": "Dark crimson around a warm golden core."
+      },
+      "oriole": {
+        "name": "Oriole",
+        "text": "Thin glowing cyan rings over the dark."
+      },
+      "vernalis": {
+        "name": "Vernalis",
+        "text": "A pink heart under spring greens and warm yellows."
+      },
+      "alya": {
+        "name": "Alya",
+        "text": "A violet haze around an amber heart."
+      },
+      "beatrix": {
+        "name": "Beatrix",
+        "text": "Bold rings of gold and pink."
+      },
+      "caeko": {
+        "name": "Caeko",
+        "text": "A red heart in sandy gold with a lavender edge."
+      },
+      "aurora": {
+        "name": "Aurora",
+        "text": "Green and magenta curtains over the night."
+      },
+      "cometa": {
+        "name": "Cometa",
+        "text": "A comet, from dark rock to an icy tail."
+      },
+      "nebula": {
+        "name": "Nebula",
+        "text": "Violet dust lit pink and blue."
+      },
+      "pulsar": {
+        "name": "Pulsar",
+        "text": "Navy blue with a cyan beam."
+      },
+      "quasar": {
+        "name": "Quasar",
+        "text": "From magenta to blazing gold."
+      },
+      "nova": {
+        "name": "Nova",
+        "text": "A bright heart and a red shockwave."
+      },
+      "eclipse": {
+        "name": "Eclipse",
+        "text": "A black disc with a golden corona."
+      },
+      "galaxia": {
+        "name": "Galaxia",
+        "text": "A galaxy: a bright centre fading into blue arms."
+      },
+      "singularis": {
+        "name": "Singularis",
+        "text": "A black hole: black with a burning accretion disc."
+      },
+      "genesis": {
+        "name": "Genesis",
+        "text": "The end of Deep Space, from white to gold."
+      },
+      "demeter": {
+        "name": "Demeter",
+        "text": "Goddess of the harvest: dark soil, green fields and ripe wheat."
+      },
+      "hermes": {
+        "name": "Hermes",
+        "text": "God of travel and messages: steel and silver to the open sky."
+      },
+      "aphrodite": {
+        "name": "Aphrodite",
+        "text": "Goddess of love: pearl and rose, born from the sea foam."
+      },
+      "artemis": {
+        "name": "Artemis",
+        "text": "Goddess of the moon and the hunt: night blue to moonlit silver."
+      },
+      "apollo": {
+        "name": "Apollo",
+        "text": "God of the sun and music: orange to bright gold and pale yellow."
+      },
+      "athena": {
+        "name": "Athena",
+        "text": "Goddess of wisdom: olive green, owl grey and silver."
+      },
+      "ares": {
+        "name": "Ares",
+        "text": "God of war: bright red and gold."
+      },
+      "poseidon": {
+        "name": "Poseidon",
+        "text": "God of the sea: abyss blue to teal and white foam."
+      },
+      "hades": {
+        "name": "Hades",
+        "text": "God of the underworld: black, ghostly violet and pale green flames."
+      },
+      "zeus": {
+        "name": "Zeus",
+        "text": "King of the gods: storm indigo to gold and white lightning."
+      },
+      "pegasus": {
+        "name": "Pegasus",
+        "text": "The winged horse: sky blue to white wings."
+      },
+      "unicorn": {
+        "name": "Unicorn",
+        "text": "From pearl to a pastel rainbow."
+      },
+      "griffin": {
+        "name": "Griffin",
+        "text": "Brown and tawny feathers to gold."
+      },
+      "minotaur": {
+        "name": "Minotaur",
+        "text": "Labyrinth stone grey, bronze, then red."
+      },
+      "basilisk": {
+        "name": "Basilisk",
+        "text": "Dark green to venom green and a yellow glare."
+      },
+      "chimera": {
+        "name": "Chimera",
+        "text": "Lion orange, goat brown and serpent green."
+      },
+      "hydra": {
+        "name": "Hydra",
+        "text": "Swamp black to teal and poison green."
+      },
+      "kraken": {
+        "name": "Kraken",
+        "text": "Ink black, deep purple and sea teal."
+      },
+      "phoenix": {
+        "name": "Phoenix",
+        "text": "Embers to flames and gold."
+      },
+      "dragon": {
+        "name": "Dragon",
+        "text": "The strongest creature of all: black scales, crimson and molten gold."
+      },
+      "bastet": {
+        "name": "Bastet",
+        "text": "The cat goddess: a tabby coat of amber and brown stripes, with a gold collar."
+      },
+      "thoth": {
+        "name": "Thoth",
+        "text": "God of writing and the moon: a silver moon in a night-blue sky, inside a papyrus rim."
+      },
+      "hathor": {
+        "name": "Hathor",
+        "text": "Her red sun disc, a wide band of turquoise and a copper rim."
+      },
+      "sobek": {
+        "name": "Sobek",
+        "text": "The Nile seen from above: blue water, green banks, then the desert."
+      },
+      "anubis": {
+        "name": "Anubis",
+        "text": "A black jackal under a headdress of gold and lapis stripes."
+      },
+      "isis": {
+        "name": "Isis",
+        "text": "The bright star Sirius in a lapis night, wrapped in turquoise and gold feathers."
+      },
+      "horus": {
+        "name": "Horus",
+        "text": "The Eye of Horus: a black pupil, a gold iris, the white of the eye and a line of kohl."
+      },
+      "set": {
+        "name": "Set",
+        "text": "The burning red desert, swallowed by a dark storm with one red flash."
+      },
+      "osiris": {
+        "name": "Osiris",
+        "text": "Green life growing out of black earth, bands of gold and lapis, and a white crown."
+      },
+      "ra": {
+        "name": "Ra",
+        "text": "The sun king: a blinding sun disc ringed in red, with a gold outline."
+      },
+      "neon": {
+        "name": "Neon",
+        "text": "Magenta and cyan tubes glowing over a dark street."
+      },
+      "chrome": {
+        "name": "Chrome",
+        "text": "A mirror ball: a white highlight, a sharp dark horizon and a bright rim."
+      },
+      "circuit": {
+        "name": "Circuit",
+        "text": "A black chip with gold pins on a green board with copper traces."
+      },
+      "hologram": {
+        "name": "Hologram",
+        "text": "A shimmering film of cyan, violet and pink."
+      },
+      "plasma": {
+        "name": "Plasma",
+        "text": "A plasma ball: a white-hot heart, magenta streams and dark glass."
+      },
+      "nanite": {
+        "name": "Nanite",
+        "text": "A swarm of liquid metal: silver and graphite waves with a teal shimmer."
+      },
+      "mainframe": {
+        "name": "Mainframe",
+        "text": "An old green screen crossed by dark scan lines."
+      },
+      "fusion": {
+        "name": "Fusion",
+        "text": "A reactor: a blue-white star held by two bright rings in a steel shell."
+      },
+      "quantum": {
+        "name": "Quantum",
+        "text": "Violet and teal fringes, thinner and thinner toward the rim."
+      },
+      "nexus": {
+        "name": "Nexus",
+        "text": "The last machine: a white-violet mind glowing inside a dark shell."
+      },
+      "red-giant": {
+        "name": "Red Giant",
+        "text": "A dying star: a small hot heart in a swollen red body, with a shed shell around it."
+      },
+      "white-dwarf": {
+        "name": "White Dwarf",
+        "text": "What is left of the star: a tiny white point inside a ring of teal and red gas."
+      },
+      "dark-matter": {
+        "name": "Dark Matter",
+        "text": "Unseen, except for pale strands of bent light in a violet haze."
+      },
+      "dark-energy": {
+        "name": "Dark Energy",
+        "text": "Space stretching apart: cyan rings, further and further from each other."
+      },
+      "entropy": {
+        "name": "Entropy",
+        "text": "Faded patches of every colour, wearing out into grey ash."
+      },
+      "void": {
+        "name": "Void",
+        "text": "Nothing at all: pure black inside a thin pale outline."
+      },
+      "heat-death": {
+        "name": "Heat Death",
+        "text": "The last warmth going out: one dim ember ring in cold grey."
+      },
+      "big-rip": {
+        "name": "Big Rip",
+        "text": "Space tearing open: crimson pieces split by widening black cracks."
+      },
+      "big-crunch": {
+        "name": "Big Crunch",
+        "text": "Everything falling back in: orange and gold rings squeezed into a white-hot point."
+      },
+      "event-horizon": {
+        "name": "Event Horizon",
+        "text": "The very last planet: a black heart inside a glowing accretion disc and a blue-white ring of light."
+      }
+    }
+  },
+  "patchNotes": {
+    "title": "Patch notes – Planet Builder Idle",
+    "description": "Every update of Planet Builder Idle: 30 new planets and a new skill tree in 1.3, challenges and auto-buy in 1.2.0, prestige and the skill tree in 1.1.0, new planets and more.",
+    "shareTitle": "Patch notes – Planet Builder Idle",
+    "shareDescription": "Every update of Planet Builder Idle: 30 new planets and a new skill tree in 1.3, challenges and auto-buy in 1.2.0, prestige and the skill tree in 1.1.0, new planets and more.",
+    "heading": "Planet Builder Idle patch notes",
+    "lead": "What changed in each version of Planet Builder Idle, newest first. Join the <a href=\"{discord}\">Discord</a> to hear about updates first and tell us what you'd like next.",
+    "pageName": "Planet Builder Idle patch notes",
+    "version": "Version {version}: {title}",
+    "fixes": "Bug fixes",
+    "releases": {
+      "1.3.1": {
+        "title": "Last stretch and a faster late game",
+        "status": "Released on Google Play for everyone",
+        "changes": [
+          "A new skill, Last stretch: once planet 95 is finished, your workers build the last planets up to ×16 faster",
+          "The last star systems are faster to build",
+          "Critical power is stronger: each level also multiplies the whole crit multiplier by ×1.1, the Crit Only bonus included",
+          "Crit Only rewards grow faster: +20, +40, +80, +160 and +320 crit multiplier",
+          "Crit streaks are weaker: each crit in a row now doubles the last one",
+          "The \"What's new\" message shows the notes of the update you missed too",
+          "The Speedrun reward now says it adds levels to Higher levels"
+        ],
+        "fixes": [
+          "Away earnings no longer show 0 when you hold far more money than you earned, and the message shows what auto-buy spent",
+          "Taps per second and the game's timing no longer jump when the phone's clock changes"
+        ]
+      },
+      "1.3.0": {
+        "title": "30 new planets, new challenges and a new skill tree",
+        "status": "Released to some players first, then to everyone with 1.3.1",
+        "changes": [
+          "30 new planets in three new star systems: <a href=\"{planets}#heliopolis\">Heliopolis</a>, <a href=\"{planets}#machina\">Machina</a> and <a href=\"{planets}#omega\">Omega</a>, up to the Event Horizon",
+          "Two new challenges: Crit Only and Ultra Broke",
+          "Every challenge now has 5 tiers, with new rewards",
+          "Auto-sacrifice and auto-prestige, earned in the Manual Labour challenge",
+          "A new skill tree with 12 new skills: every tree was reset and all the Planet Dust spent on it is given back",
+          "Workers keep all their XP and bonuses; those above the max level work at the max level until Higher levels raises it",
+          "The whole game was rebalanced, from planet 1 to planet 100",
+          "A thank-you gift: ×2 income for your next 4 hours of play"
+        ],
+        "fixes": []
+      },
+      "1.2.1": {
+        "title": "Now in French",
+        "status": "Released on Google Play",
+        "changes": [
+          "The game is now in French: it follows your phone's language, or pick one in Settings › Language",
+          "Swipe between planets while the planet upgrades are open",
+          "The planet upgrades show the planet's income per second and per tap",
+          "Join our Discord from the Prestige tab",
+          "<a href=\"{privacy}\">Privacy policy</a> in Settings: crash reports and game stats help us fix bugs and improve the game"
+        ],
+        "fixes": [
+          "Smoother auto-buy right after a prestige",
+          "Swiping between planets no longer gets stuck after very fast tapping",
+          "The new worker bonus pop-up now hides after 5 seconds"
+        ]
+      },
+      "1.2.0": {
+        "title": "Challenges, auto-buy and two new star systems",
+        "status": "Released on Google Play",
+        "changes": [
+          "Challenges: 5 runs with special rules and permanent rewards, opened once planet 20 is finished",
+          "Auto-buy for planet upgrades, permanent upgrades and workers, earned in the Manual Labour challenge",
+          "20 new planets in two new star systems: Olympus and Bestiary",
+          "Cloud save with Google Play Games",
+          "A star on the planet upgrades bar once a planet is mastered",
+          "A \"What's new\" message after each update, with a link to the Discord"
+        ],
+        "fixes": [
+          "The Travel button no longer lands one planet short when planets finish quickly",
+          "Ad rewards never play behind an ad that is still open",
+          "The welcome-back message stays on screen after finishing many planets while away",
+          "The sacrifice result pop-up stays on screen when a worker gets many new bonuses at once"
+        ]
+      },
+      "1.1.1": {
+        "title": "Buy ×1, ×5, ×25 or Max",
+        "status": "Released on Google Play for everyone",
+        "changes": [
+          "Buy upgrades ×1, ×5, ×25 or Max at once",
+          "Join our Discord from Settings",
+          "Warm welcome now stacks with the ×2 ad boost: ×4 income (2 h max)",
+          "Starting money grows much faster with each level, and costs less",
+          "Harvest is cheaper, Synergy is pricier",
+          "Auto-equip: a new worker slot goes to your best resting worker",
+          "Momentum shows its icon on the Planet tab",
+          "Clearer Work per level text",
+          "Planets 35 to 40: the dev team's picks"
+        ],
+        "fixes": []
+      },
+      "1.1.0": {
+        "title": "Prestige, the skill tree and 50 planets",
+        "status": "Closed test",
+        "changes": [
+          "Prestige: start over for Planet Dust, a permanent income boost",
+          "Skill tree: 27 nodes to buy with Planet Dust, including Auto-tap, critical taps and Momentum",
+          "Dust draw: spin the wheel for epic workers and the new Astral rarity",
+          "50 planets in 5 star systems, with a planet list by system",
+          "Workers can go past level 100",
+          "Taps-per-second counter",
+          "Big numbers setting: letters or scientific",
+          "Balancing for the longer game"
+        ],
+        "fixes": []
+      },
+      "1.0.1": {
+        "title": "Glacia, Ignis and rewarded ads",
+        "status": "Closed test",
+        "changes": [
+          "Two new planets: icy Glacia and fiery Ignis",
+          "Optional rewarded ads: double your welcome-back gains, a ×2 income boost and free worker draws",
+          "Money and plants per second shown in the header",
+          "Tapping with several fingers no longer loses taps",
+          "Planet upgrades close in one tap",
+          "A cleaner planet page",
+          "Balancing: stronger workers, bigger mastery rewards, a pricier Harvest and a new \"work speed\" bonus"
+        ],
+        "fixes": []
+      },
+      "1.0.0": {
+        "title": "The first version",
+        "status": "Closed test",
+        "changes": [
+          "Five planets to build cell by cell, from Ferros to Iris",
+          "Planet upgrades, permanent upgrades and planet mastery",
+          "Plants and robot workers with rarities, levels and sacrifices",
+          "Progress while away, with a welcome-back message"
+        ],
+        "fixes": []
+      }
+    }
+  },
+  "socials": {
+    "title": "Community and socials – Planet Builder Idle",
+    "description": "Join the Planet Builder Idle Discord, watch the trailer and devlog Shorts on YouTube, or contact the developer.",
+    "shareTitle": "Community and socials – Planet Builder Idle",
+    "shareDescription": "Join the Planet Builder Idle Discord, watch the trailer and devlog Shorts on YouTube, or contact the developer.",
+    "heading": "Planet Builder Idle community and socials",
+    "lead": "Talk with other players and the developer, follow the devlog videos on YouTube, Instagram and TikTok, and hear about every update first.",
+    "pageName": "Planet Builder Idle community and socials",
+    "cards": {
+      "discord": {
+        "title": "Discord",
+        "text": "The Planet Builder Idle server: chat with players, share your planets, report bugs and suggest features. Patch notes are posted there first."
+      },
+      "youtube": {
+        "title": "YouTube · @SimonDery-Games",
+        "text": "The trailer, devlog Shorts and planet rankings."
+      },
+      "instagram": {
+        "title": "Instagram · @simondery.games",
+        "text": "Reels of planets being built, updates and behind the scenes."
+      },
+      "tiktok": {
+        "title": "TikTok · @simondery.games",
+        "text": "Short clips of the game."
+      },
+      "email": {
+        "title": "Email",
+        "text": "games.simondery@gmail.com, for questions, feedback or press."
+      },
+      "play": {
+        "title": "Google Play",
+        "text": "Download the game, and leave a review if you enjoy it."
+      }
+    },
+    "videosTitle": "Latest videos",
+    "trailerCaption": "Trailer"
+  },
+  "cta": {
+    "title": "Build these planets yourself",
+    "text": "Planet Builder Idle is free on Google Play. iOS coming soon."
+  },
+  "privacy": {
+    "title": "Privacy policy – Planet Builder Idle",
+    "description": "What personal information Planet Builder Idle uses, why, who receives it, how long it is kept, and your choices and rights.",
+    "shareTitle": "Privacy policy – Planet Builder Idle",
+    "shareDescription": "What personal information Planet Builder Idle uses, why, who receives it, how long it is kept, and your choices and rights.",
+    "pageName": "Planet Builder Idle privacy policy"
+  }
+}

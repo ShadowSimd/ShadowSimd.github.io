@@ -1,0 +1,216 @@
+{
+  "baseUrl": "https://shadowsimd.github.io",
+  "languages": ["en", "fr"],
+  "defaultLanguage": "en",
+  "links": {
+    "play": "https://play.google.com/store/apps/details?id=ca.simondery.planetbuilderidle",
+    "discord": "https://discord.gg/56rw8g4PUt",
+    "youtube": "https://www.youtube.com/@SimonDery-Games",
+    "instagram": "https://www.instagram.com/simondery.games/",
+    "tiktok": "https://www.tiktok.com/@simondery.games",
+    "email": "games.simondery@gmail.com"
+  },
+  "skillCount": 40,
+  "challengeCount": 7,
+  "tierCount": 5,
+  "updated": {
+    "home": "2026-12-24",
+    "planets": "2026-12-24",
+    "patch-notes": "2026-12-24",
+    "socials": "2026-12-24",
+    "privacy": "2026-12-03"
+  },
+  "features": [
+    {
+      "id": "build",
+      "planet": "ferros"
+    },
+    {
+      "id": "planets",
+      "planet": "earth"
+    },
+    {
+      "id": "upgrade",
+      "planet": "aurum"
+    },
+    {
+      "id": "workers",
+      "planet": "pulsar"
+    },
+    {
+      "id": "prestige",
+      "planet": "nebula"
+    },
+    {
+      "id": "dustDraw",
+      "planet": "phoenix"
+    },
+    {
+      "id": "challenges",
+      "planet": "zeus"
+    },
+    {
+      "id": "away",
+      "planet": "umbra"
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "iris",
+      "file": "iris-planet-complete"
+    },
+    {
+      "id": "team",
+      "file": "singularis-worker-team"
+    },
+    {
+      "id": "workers",
+      "file": "robot-workers"
+    },
+    {
+      "id": "upgrades",
+      "file": "upgrades"
+    },
+    {
+      "id": "prestige",
+      "file": "prestige-planet-dust"
+    },
+    {
+      "id": "skillTree",
+      "file": "skill-tree"
+    },
+    {
+      "id": "challenges",
+      "file": "challenges"
+    },
+    {
+      "id": "dustDraw",
+      "file": "dust-draw-wheel"
+    }
+  ],
+  "trailer": {
+    "id": "imKuHfLdIdY",
+    "uploadDate": "2026-11-23T07:06:00-08:00",
+    "duration": "PT28S"
+  },
+  "homeShorts": 4,
+  "shorts": [
+    {
+      "id": "jT8ecE1KqZc",
+      "title": "+100 vs ×1.5 every tap: which planet is built first?"
+    },
+    {
+      "id": "yuBCCatj-n8",
+      "title": "HUSS HUSS HUSS"
+    },
+    {
+      "id": "rnNHuK9NBJc",
+      "title": "Every cell is a maAAah"
+    },
+    {
+      "id": "96-15wgZUm8",
+      "title": "I HATE forced ads"
+    },
+    {
+      "id": "R5GPG1xA0c4",
+      "title": "400 000 is CRAZY"
+    },
+    {
+      "id": "9WPus4kJM1U",
+      "title": "I added challenges to my game"
+    },
+    {
+      "id": "sLsspKlWbII",
+      "title": "Upgrading in my game sucks... so I fixed it"
+    },
+    {
+      "id": "532kEGYaUQ0",
+      "title": "Ranking the top 5 planets"
+    },
+    {
+      "id": "aLfZJFupIkU",
+      "title": "Noob vs Pro"
+    },
+    {
+      "id": "q3cwpehiBxo",
+      "title": "This game is so satisfying"
+    }
+  ],
+  "cells": [2052, 2932, 3968, 5168, 6508, 8020, 9688, 11512, 13484, 15620],
+  "systems": [
+    {
+      "id": "origin",
+      "planets": ["ferros", "sylva", "maris", "zephyra", "ignis", "glacia", "fulmen", "magmos", "umbra", "iris"]
+    },
+    {
+      "id": "geode",
+      "planets": ["amethys", "cuprum", "hematis", "smaragda", "sapphira", "rubis", "obsidia", "jada", "argenta", "aurum"]
+    },
+    {
+      "id": "solar-system",
+      "planets": ["sun", "mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune", "pluto"]
+    },
+    {
+      "id": "frontier",
+      "planets": ["khoros", "axioma", "rosalia", "black-hole", "arrakis", "oriole", "vernalis", "alya", "beatrix", "caeko"]
+    },
+    {
+      "id": "deep-space",
+      "planets": ["aurora", "cometa", "nebula", "pulsar", "quasar", "nova", "eclipse", "galaxia", "singularis", "genesis"]
+    },
+    {
+      "id": "olympus",
+      "planets": ["demeter", "hermes", "aphrodite", "artemis", "apollo", "athena", "ares", "poseidon", "hades", "zeus"]
+    },
+    {
+      "id": "bestiary",
+      "planets": ["pegasus", "unicorn", "griffin", "minotaur", "basilisk", "chimera", "hydra", "kraken", "phoenix", "dragon"]
+    },
+    {
+      "id": "heliopolis",
+      "planets": ["bastet", "thoth", "hathor", "sobek", "anubis", "isis", "horus", "set", "osiris", "ra"]
+    },
+    {
+      "id": "machina",
+      "planets": ["neon", "chrome", "circuit", "hologram", "plasma", "nanite", "mainframe", "fusion", "quantum", "nexus"]
+    },
+    {
+      "id": "omega",
+      "planets": ["red-giant", "white-dwarf", "dark-matter", "dark-energy", "entropy", "void", "heat-death", "big-rip", "big-crunch", "event-horizon"]
+    }
+  ],
+  "releases": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-24"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-12"
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-28"
+    },
+    {
+      "version": "1.1.1",
+      "date": "2026-11-22"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-16"
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-11-12"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-04"
+    }
+  ]
+}

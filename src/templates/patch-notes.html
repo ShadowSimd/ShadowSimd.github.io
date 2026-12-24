@@ -1,0 +1,31 @@
+    <section class="hero">
+      <div class="wrap narrow">
+        <h1>{{patchNotes.heading}}</h1>
+        <p class="lead">{{patchNotes.lead}}</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap narrow">
+{{#page.releases}}
+        <article class="card release" id="{{anchor}}">
+          <h2>{{heading}} <span class="tag"><time datetime="{{date}}">{{when}}</time> · {{status}}</span></h2>
+          <ul>
+{{#changes}}
+            <li>{{.}}</li>
+{{/changes}}
+          </ul>
+{{#hasFixes}}
+          <h3>{{patchNotes.fixes}}</h3>
+          <ul>
+{{#fixes}}
+            <li>{{.}}</li>
+{{/fixes}}
+          </ul>
+{{/hasFixes}}
+        </article>
+{{/page.releases}}
+      </div>
+    </section>
+
+{{>cta}}

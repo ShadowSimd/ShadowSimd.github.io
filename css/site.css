@@ -53,6 +53,7 @@ section { padding: 48px 0; }
   color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; font-size: 0.95rem;
 }
 .site-nav a:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
+.site-nav .language { border: 1px solid rgba(255, 255, 255, 0.16); color: var(--text); }
 .site-nav a[aria-current="page"] { color: var(--accent-light); background: rgba(220, 168, 210, 0.10); }
 
 /* Buttons */
@@ -188,4 +189,3 @@ section { padding: 48px 0; }
 .policy th { color: var(--accent-light); font-weight: 600; }
 .policy td:first-child { color: var(--text); }
 .policy td { color: var(--muted); }
-.lang-switch { margin: -8px 0 0; font-size: 0.95rem; }

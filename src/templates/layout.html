@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="{{language.htmlLang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description|attr}}">
+  <link rel="canonical" href="{{page.url}}">
+{{#page.alternates}}
+  <link rel="alternate" hreflang="{{code}}" href="{{url}}">
+{{/page.alternates}}
+  <meta name="theme-color" content="#0B0E1A">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Planet Builder Idle">
+  <meta property="og:locale" content="{{language.ogLocale}}">
+  <meta property="og:title" content="{{page.shareTitle|attr}}">
+  <meta property="og:description" content="{{page.shareDescription|attr}}">
+  <meta property="og:url" content="{{page.url}}">
+  <meta property="og:image" content="{{page.image}}">
+{{#page.graphic}}
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+{{/page.graphic}}
+  <meta property="og:image:alt" content="{{page.imageAlt|attr}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{page.shareTitle|attr}}">
+  <meta name="twitter:description" content="{{page.shareDescription|attr}}">
+  <meta name="twitter:image" content="{{page.image}}">
+  <script type="application/ld+json">
+{{page.jsonLd}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">{{common.skip}}</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{paths.home}}"><img src="/images/favicon.png" alt="" width="36" height="36">Planet Builder Idle</a>
+      <nav class="site-nav" aria-label="{{common.mainNav|attr}}">
+{{#page.nav}}
+        <a href="{{url}}"{{current}}>{{label}}</a>
+{{/page.nav}}
+{{#page.otherLanguages}}
+        <a class="language" href="{{url}}" hreflang="{{code}}" lang="{{code}}">{{name}}</a>
+{{/page.otherLanguages}}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{page.body}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="{{common.footerNav|attr}}">
+        <a href="{{playLink}}">Google Play</a>
+        <a href="{{links.discord}}">Discord</a>
+        <a href="{{links.youtube}}">YouTube</a>
+        <a href="{{links.instagram}}">Instagram</a>
+        <a href="{{links.tiktok}}">TikTok</a>
+{{#page.footer}}
+        <a href="{{url}}"{{current}}>{{label}}</a>
+{{/page.footer}}
+      </nav>
+      <p>{{common.questions}} <a href="mailto:{{links.email}}">{{links.email}}</a></p>
+      <p>© 2026 {{common.legal}}</p>
+    </div>
+  </footer>
+{{#page.hasVideos}}
+  <script src="/js/videos.js" defer></script>
+{{/page.hasVideos}}
+</body>
+</html>

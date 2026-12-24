@@ -1,0 +1,32 @@
+    <section class="hero">
+      <div class="wrap narrow">
+        <h1>{{planets.heading}}</h1>
+        <p class="lead">{{planets.lead}}</p>
+        <ul class="system-nav" aria-label="{{planets.systemsNav|attr}}">
+{{#page.systems}}
+          <li><a href="#{{id}}">{{number}} · {{name}}</a></li>
+{{/page.systems}}
+        </ul>
+      </div>
+    </section>
+
+{{#page.systems}}
+    <section class="system" id="{{id}}">
+      <div class="wrap">
+        <h2>{{title}} <small>{{range}}</small></h2>
+        <p class="section-intro">{{intro}}</p>
+        <ol class="planets">
+{{#planets}}
+          <li class="planet" id="{{slug}}">
+            <img src="/images/planets/planet-builder-idle-{{slug}}.webp" alt="{{alt|attr}}" width="480" height="480" loading="lazy">
+            <span class="num">{{place}} · {{label}}</span>
+            <h3>{{name}}</h3>
+            <p>{{text}} {{cells}}</p>
+          </li>
+{{/planets}}
+        </ol>
+      </div>
+    </section>
+
+{{/page.systems}}
+{{>cta}}
